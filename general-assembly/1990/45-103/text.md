@@ -20,6 +20,8 @@ Mindful of the Convention on the Rights of the Child, which entered into force o
 
 2. Requests the Secretary-General to continue to promote and monitor, by using the Centre for Social Development and Humanitarian Affairs of the Secretariat as a focal point, the inclusion of youth-related projects and activities in the programmes of United Nations bodies and specialized agencies, specifically on such themes as communication, health, malnutrition, poverty, housing, culture, youth employment, illiteracy, juvenile delinquency, education, leisure-time activities, drug abuse and the environment;
 
+3. Calls upon Member States to enable young people to obtain a modern education on such subjects as environmental issues,
+
 4. Decides to devote a plenary meeting at its fiftieth session to youth questions, as 1995 marks the fiftieth anniversary of the Charter of the United Nations and the tenth anniversary of International Youth Year,
 
 5. Calls upon the United Nations Postal Administration to produce commemorative United Nations stamps in 1995 to mark the tenth anniversary of International Youth Year;
@@ -49,8 +51,6 @@ Mindful of the Convention on the Rights of the Child, which entered into force o
 Footnotes
 
 5° Winning the Human Race? The Report of the Independent Commission on International Humanitarian Issues (London and New Jersey, Zed Books Ltd., 1988).
-
-3. Calls upon Member States to enable young people to obtain a modern education on such subjects as environmental issues,
 
 5! See A/40/256, annex.
 
