@@ -22,6 +22,8 @@ Noting with appreciation the continuing efforts of the Secretary-General and his
 
 3. Welcomes the fact that commitment to selfdetermination for the Cambodian people through free and fair elections organized and conducted by the United Nations and full respect for human rights have been incorporated in the provisions of the settlement; for and full observance of the human rights and fundamental freedoms of the Cambodian people and to assist them to exercise their right to self-determination through free and fair elections, as provided for in the Paris Agreements;
 
+4. Calls upon all parties concerned to ensure respect
+
 5. Also calls upon all parties concerned to comply fully with the cease-fire that entered into force at the time of the signature of the Paris Agreements;
 
 6. Urges all parties concerned to implement fully the terms of the Paris Agreements, in close cooperation with the United Nations Transitional Authority in Cambodia;
@@ -37,7 +39,3 @@ Noting with appreciation the continuing efforts of the Secretary-General and his
 50th plenary meeting
 
 20 November 1991
-
-Footnotes
-
-4. Calls upon all parties concerned to ensure respect
