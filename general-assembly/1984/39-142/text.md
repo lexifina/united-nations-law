@@ -38,6 +38,8 @@ Declares that:
 
 1. Drug trafficking and drug abuse are extremely serious problems which, owing to their magnitude, scope and widespread pernicious effects. have become an international criminal activity demanding urgent attention and maximum priority.
 
+2. The illegal production of, illicit demand for, abuse of and illicit trafficking in drugs impede economic and social progress, constitute a grave threat to the security and development of many countries and peoples and should be combated by all moral, legal and institutional means, at the national, regional and international levels.
+
 3. The eradication of trafficking in narcotic drugs is the collective responsibility of all States, especially those affected by problems relating to illicit production, trafficking or abuse.
 
 4. States Members shall utilize the legal instruments against the illicit production of and demand for, abuse of and illicit traffic in drugs and adopt additional measures to counter new manifestations of this shameful and heinous crime.
@@ -47,8 +49,6 @@ Declares that:
 Footnotes
 
 209 Resolution 217 A (III).
-
-2. The illegal production of, illicit demand for, abuse of and illicit trafficking in drugs impede economic and social progress, constitute a grave threat to the security and development of many countries and peoples and should be combated by all moral, legal and institutional means, at the national, regional and international levels.
 
 210 See Official Records of the Economic and Social Council, 1981, Supplement No. 4 (E/1981/24), annex II.
 
