@@ -134,6 +134,8 @@ GRAND TOTAL 130,314,230
 
 3. The appropriations for technical assistance programmes under part V shall be administered in accordance with the Financial Regulations of the United Nations, except that the definition of obligations and the period of validity of obligations shall be in accordance with the procedures and practices established for the Technical Assistance component of the United Nations Development Programme;
 
+4. The provisions under sections 1, 3, 5 and 11, in a total amount of $192,880 relating to the Permanent Central Narcotics Board and the Drug Supervisory Body, shall be administered as a_ unit;
+
 5. The provisions under sections 1, 3, 4, 5, 6 and 10, in a total amount of $494,560 relating to the United Nations Joint Staff Pension Board and the United Nations Staff Pension Committee, shall be administered in accordance with article XX VII of the Regulations of the United Nations Joint Staff Pension Fund;
 
 6. In addition to the appropriations voted under paragraph 1 above, an amount of $17,500 is appropriated from the accumulated income of the Library Endowment Fund for the purchase of books, periodicals, maps, and library equipment and such other expenses of the Library at the Palais des Nations as are in accordance with the objects and provisions of the endowment.
@@ -185,7 +187,3 @@ Resolves that for the financial year 1967:
 (a) $13,249,800, being the estimated staff assessment income for 1967;
 
 (b) Less $664,900,2® representing the decrease in the revised income from staff assessment for 1966; (c) $103,836, being the excess of the actual income over the approved estimated income from staff assessment for 1965.
-
-Footnotes
-
-4. The provisions under sections 1, 3, 5 and 11, in a total amount of $192,880 relating to the Permanent Central Narcotics Board and the Drug Supervisory Body, shall be administered as a_ unit;
