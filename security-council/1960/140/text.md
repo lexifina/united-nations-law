@@ -1,0 +1,13 @@
+# S/RES/140 (1960): On admission of the Malagasy Republic (Madagascar) to membership in the United Nations
+
+140 (1960). Resolution of 29 June 1960 [S/4359]
+
+The Security Council,
+
+Having examined the application of the Malagasy Republic, 19
+
+Recommends to the General Assembly that the Malagasy Republic be admitted to membership in the United Nations.
+
+Adopted unanimously at the 870th meeting.
+
+19 Ibid., document S/4352/Rev.1.
