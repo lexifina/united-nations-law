@@ -1,0 +1,11 @@
+# S/RES/153 (1960): On admission of Gabon to membership in the United Nations
+
+153 (1960). Resolution of 23 August 1960 [S/4465]
+
+The Security Council,
+
+Having examined the application of the Gabon Republic, 30 Recommends to the General Assembly that the Gabon Republic be admitted to membership in the United Nations.
+
+Adopted unanimously at the 891st meeting.
+
+30 Ibid., document S/4436.
