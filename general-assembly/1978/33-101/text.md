@@ -1,0 +1,37 @@
+# A/RES/33/101: Status of the International Convention on the Elimination of All Forms of Racial Discrimination
+
+33/101. Status of the International Convention on the Elimination of All Forms of Racial Discrimination
+
+The General Assembly,
+
+Recalling its resolutions 3057 (XXVIII) of 2 November 1973, 3135 (XXVIII) of 14 December 1973, 3225 (XXIX) of 6 November 1974, 3381 (XXX) of 10 November 1975, 31/79 of 13 December 1976 and 32/11 of 7 November 1977,
+
+1. Takes note of the report of the Secretary- General‘? on the status of the International Convention on the Elimination of All Forms of Racial Discrimination;
+
+2. Expresses its satisfaction with the increase in the number of States which have ratified the Convention or acceded thereto;
+
+3. Reaffirms once again its conviction that ratification of or accession to the Convention on a universal basis and implementation of its provisions are necessary for the realization of the objectives of the Decade for Action to Combat Racism and Racial Discrimination;
+
+4. Requests States which have not yet become parties to the Convention to ratify it or accede thereto;
+
+5. Appeals to States parties to the Convention to study the possibility of making the declaration provided for in article 14 of the Convention;
+
+6. Requests the Secretary-General to continue to submit to the General Assembly annual reports concerning the status of the Convention, in accordance with Assembly resolution 2106 A (XX) of 21 December 1965.
+
+86th plenary meeting
+
+16 December 1978
+
+Footnotes
+
+45 A/33/262.
+
+48 Report of the World Conference to Combat Racism and Racial Discrimination, Geneva, 14-25 August 1978 (United Nations publication, Sales No. E.79.XTV.2), chap. II. 47 A/33/147 and Corr.1.
+
+48 Resolution 2106 A (XX), annex.
+
+49 Official Records of the General Assembly, Thirty-third Session, Supplement No. 18 (A/33/18).
+
+50 Resolution 2106 A (XX), annex.
+
+51 Resolution 3057 (XXVIII), annex. 52 See A/CONF.92/8.
