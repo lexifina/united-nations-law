@@ -1,0 +1,11 @@
+# S/RES/763 (1992): On admission of Georgia to membership in the United Nations
+
+Resolution 763 (1992) of 6 July 1992
+
+The Security Council,
+
+Having examined the application of the Republic of Georgia for admission to the United Nations, 403
+
+Recommends to the General Assembly that the Republic of Georgia be admitted to membership in the United Nations.
+
+Adopted without a vote at the 3091st meeting.
