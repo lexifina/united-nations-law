@@ -132,6 +132,8 @@ C. Contingency fund and additional expenditures
 
 7. The programme budget shall include expenditures related to political activities of a “perennial” character whose mandates are renewed annually, together with their related conference costs. tional expenditures relating to the biennium derived from legislative mandates not provided for in the proposed programme budget or, subject to the provisions of paragraph 11 below, from revised estimates.
 
+8. The programme budget shall include a contingency fund expressed as a percentage of the overall budget level, to accommodate addi- Assembly
+
 9. If additional expenditures, as defined in paragraph 8 above, are proposed that exceed resources available within the contingency fund, such additional expenditures can only be included in the budget through redeployment of resources from low-priority areas or modifications of existing activities. Otherwise, such additional activities will have to be deferred until a later biennium.
 
 10. A comprehensive solution to the problem of all additional expenditures, including those deriving from inflation and currency fluctuation, is also necessary. It is desirable to accommodate these expenditures, within the overall level of the budget, either as a reserve or as a separate part of the contingency fund set up in paragraph 8 above. The Secretary- General should examine ail aspects related to the question and report, through the Advisory Committee on Administrative and Budgetary Questions and the Committee for Programme and Co-ordination, to the General Assembly at its forty-second session.
@@ -181,5 +183,3 @@ Footnotes
 115 Official Records of the General Assembly, Forty-first Session, Supplement No. 38 (A/41/38 and Corr.2).
 
 116 See annex II to the present resolution.
-
-8. The programme budget shall include a contingency fund expressed as a percentage of the overall budget level, to accommodate addi- Assembly
