@@ -1,0 +1,13 @@
+# S/RES/663 (1990): On admission of Liechtenstein to membership in the United Nations
+
+Resolution 663 (1990) of 14 August 1990
+
+The Security Council,
+
+Having examined the application of the Principality of Liechtenstein for admission to the United Nations, 122
+
+Recommends to the General Assembly that the Principality of Liechtenstein be admitted to membership in the United Nations.
+
+Approved unanimously at the 2936th meeting.
+
+122 Official Records of the Security Council, Forty-fifth Year, Supplement for July, August and September 1990, document S/21486.
