@@ -1,0 +1,13 @@
+# S/RES/212 (1965): On admission of the Maldives to membership in the United Nations
+
+Resolution 212 (1965) of 20 September 1965
+
+The Security Council,
+
+Having examined the application of the Maldive Islands for admission to the United Nations, 41
+
+Recommends to the General Assembly that the Maldive Islands be admitted to membership in the United Nations.
+
+Adopted unanimously at the 1243rd meeting
+
+41 Ibid., Supplement for July, August and September 1965, document S/6645.
