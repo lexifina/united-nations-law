@@ -18,6 +18,8 @@ Noting the growth of the public sector in the socioeconomic life of the developi
 
 2. Takes note of the report of the Secretary-General on the role of the public sector in promoting the economic development of.developing countries, 64 prepared in accordance with General Assembly resolution 3335 (XXIX) of 17 December 1974; progress in the implementation of the International Development Strategy for the Second United Nations Development Decade, a further comprehensive study of all available data on the present and potential capacity of the public sector to promote economic development with a view to facilitating the exchange of information and experience among countries;
 
+3. Invites the Secretary-General to undertake, in conjunction with the biennial review and appraisal of
+
 4. Requests the Secretary-General, in carrying out these tasks, to utilize the capacity and experience available in relevant national institutions, especially those in developing countries, to take into account views expressed by Governments on the subject and to bear in mind, inter alia, the impact of the public sector on:
 
 (a) The criteria and practices employed by developing countries with regard to the role and place of the public sector in the over-all development policy;
@@ -37,8 +39,6 @@ The creation of broader employment opportunities and the reduction of unemployme
 12 December 1975
 
 Footnotes
-
-3. Invites the Secretary-General to undertake, in conjunction with the biennial review and appraisal of
 
 justice,
 
