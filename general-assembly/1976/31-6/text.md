@@ -400,6 +400,8 @@ INTRODUCTION
 
 7. But these régimes have proved to be immune to persuasion. They have met the peaceful and just demands of the oppressed people by ruthless repression and have caused immense suffering in a desperate effort to preserve and consolidate racist domination.
 
+8. The record of the apartheid régime which seized power in 1948 has few parallels in history for its inhumanity. 26 Resolution 3068 (XXVIII), annex.
+
 9. The black people, who constitute the overwhelming majority of the population of the country, have been constantly humiliated and brutally exploited. Millions of people have been forcibly moved from their homes to barren reserves or urban ghettos in an attempt to enforce racial segregation. Millions of Africans have been imprisoned under pass laws and other racist legislation. Thousands of patriots have been sentenced to long years in prison or tortured or banished. Hundreds of people have been massacred for peaceful demonstrations against racism.
 
 10. The African workers have been denied elementary trade-union rights; they have been imprisoned or killed for nothing more than the “offence” of participating in strikes.
@@ -743,8 +745,6 @@ I [hid., Supplement No. 22A (A/31/22/Add.1-3).
 24 A/31/196 and Corr.1, annex.
 
 25 See A/31/197, annexes I to IV.
-
-8. The record of the apartheid régime which seized power in 1948 has few parallels in history for its inhumanity. 26 Resolution 3068 (XXVIII), annex.
 
 27 Official Records of the General Assembly, Thirty-first Session, Supplement No. 22 (A/31/22).
 
