@@ -1,0 +1,13 @@
+# S/RES/292 (1971): On admission of Bhutan to membership in the United Nations
+
+Resolution 292 (1971) of 10 February 1971
+
+The Security Council,
+
+Having examined the application of Bhutan 61 for admission to the United Nations,
+
+Recommends to the General Assembly that Bhutan be admitted to membership in the United Nations.
+
+Adopted unanimously at the 1566th meeting.
+
+61 See Official Records of the Security Council, Twenty-fifth Year, Supplement for October, November and December 1970, document S/10050.
