@@ -136,6 +136,8 @@ B. GENERAL ACCOUNT
 
 2. The individual scholarship programme of the General Account provides sponsorship for one hundred eighty-five Namibian students, the majority of whom are studying at university level in the United States of America.
 
+3. The General Account also supports six training projects similar to those of the Nationhood Programme and one project that makes a major contribution to the operating expenses of the Namibia Secon­ dary Technical School at Loudima, the Congo.
+
 4. The General Account provides social and medical assistance for expatriate Namibians in need, generally students, and covers the return travel expenses of scholarship holders who have completed their degrees.
 
 C. INSTilUfE FOR Namibia ACCOUNT
@@ -143,8 +145,6 @@ C. INSTilUfE FOR Namibia ACCOUNT
 5. The Institute for Namibia Account of the Fund provided most of the funding for the budget of the United Nations Institute for Na­ mibia at Lusaka. The Institute shall cease its operations on 30 Sep­ tember 1990.
 
 Footnotes
-
-3. The General Account also supports six training projects similar to those of the Nationhood Programme and one project that makes a major contribution to the operating expenses of the Namibia Secon­ dary Technical School at Loudima, the Congo.
 
 -2 A/44/940-S/21270, annex.
 
