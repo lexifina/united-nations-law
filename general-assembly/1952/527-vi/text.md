@@ -1,0 +1,35 @@
+# A/RES/527(VI): Living standards of the working population
+
+527(VI). Living standards of the working population
+
+The General Assembly,
+
+Considering that general developments in the world economic situation since the fifth session of the General Assembly are likely to affect adversely the economic stability of many countries, and considering ‘that, in addition, real wages in many countries have declined owing to price increases and inflation, a circumstance which may likewise adversely affect the living standards of the working population,
+
+Bearing in mind that Article 55 of the Charter provides that the United Nations shall promote higher standards of living, full employment, and conditions of economic and social progress and development, and that under Article 56 of the Charter the Member States have pledged themselves to take “joint and separate action in co-operation with the Organization” for the achievement of these purposes,
+
+Considering that, in promoting economic progress, normal trade relations among all countries are most important for the raising of living standards in both exporting and importing countries,
+
+Emphasizing the recommendations made by the Economic and Social Council at its twelfth and thirteenth sessions regarding the maintenance of living standards and of the purchasing power of the sections of the population with lower incomes, and regarding the prevention of the development of inflationary pressure and speculative profits,
+
+_ 1. Requests the Economic and Social Council to continue to pay special attention to changes occurring in the standards of living of the working population, and to provide for the working out of adequate statistical methods and techniques so as best to facilitate the gathering and use of pertinent data in order to enable the Secretary-General to publish regular annual reports showing changes in absolute levels of living conditions in all countries and which would permit the study of this problem in the light of changing general economic conditions; and invites all Member States to furnish to the Secretary-General all the data required
+
+2. Recommends that all Members of the United Nations, in order to combat inflation aud to maintain and raise the general standard of living of their populations, give special attention (i) in the domestic sphere, to increasing the production of food and consumer goods, to reducing the burden of taxation of the lower-income population groups, to adopting social legislation and other measures for improving conditions of health, housing and education and for strengthening trade-union rights; and (ii) in the international sphere, to promoting economic and commercial relations between
+
+365th plenary meeting,
+
+26 January 1952.
+
+Footnotes
+
+*See Official Records of the General Assembly, Sixth Sesston, Supplement No, 3.
+
+* See resolution No. 26 adopted on 7 December 1951 by the Conference of the Food and Agriculture Organization of the United Nations at its sixth session.
+
+* See resolution adopted on 13 July 1951 by the General Conference of the United Nations Educational, Scientific and Cultural Organization at its sixth session. See also documents E/2052/Add. 1 and Corr. 1.
+
+* See resolution 374 (XIII) adopted on 13 September 1951 by the Economic and Social Council.
+
+“See Official Records of the General Assembly, Sixth Session, Annexes, agenda item 21, document A/2000.
+
+“ Ibid., Second Committee, 189th meeting.
