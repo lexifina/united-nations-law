@@ -1,0 +1,19 @@
+# A/RES/53/23: Credentials of representatives to the fifty-third session of the General Assembly
+
+RESOLUTION ADOPTED BY THE GENERAL ASSEMBLY
+
+[without reference to a Main Committee (A/53/556)]
+
+53/23. Credentials of representatives to the fifty-third session of the General Assembly
+
+The General Assembly,
+
+Having considered the first report of the Credentials Committee and the recommendation contained therein,[1]
+
+Approves the first report of the Credentials Committee.
+
+54th plenary meeting
+
+10 November 1998
+
+[1] A/53/556.
