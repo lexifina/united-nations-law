@@ -1,0 +1,37 @@
+# A/RES/806(VIII): Application of San Marino to become a party to the Statute of the International Court of Justice
+
+806(VIII). Application of San Marino to become a party to the Statute of the International Court of Justice
+
+Whereas the Government of the Republic of San Marino, by a communication dated 6 November 1953 addressed to the Secretary-General, has expressed the desire to learn the conditions under which San Marino could become a party to the Statute of the International Court of Justice,
+
+Whereas Article 93, paragraph 2, of the Charter provides that a State which is not a Member of the United Nations may become a party to the Statute of the Court on conditions to be determined in each case
+
+Whereas the Security Council has adopted a recommendation 1° on this matter,
+
+The General Assembly
+
+Determines, in pursuance of Article 93, paragraph 2, of the Charter and upon the recommendation of the Security Council, the conditions on which San Marino may become a party to the Statute of the International Court of Justice, as follows:
+
+“San Marino will become a party to the Statute on the date of the deposit with the Secretary-General of the United Nations of an instrument, signed on behalf of the Government of the Republic of San
+
+Marino and ratified as may be required by the constitutional law of San Marino, containing:
+
+“(a) Acceptance of the provisions of the Statute of the International Court of Justice;
+
+“(b) Acceptance of all the obligations of a Member of the United Nations under Article 94 of the
+
+Charter;
+
+“(c) An undertaking to contribute to the expenses of the Court such equitable amount as the General
+
+Assembly shall assess from time to time after consultation with the Government of San Marino.”
+
+471st plenary meeting,
+
+9 December 1953.
+
+Footnotes
+
+8 See document S/3137. of the Security Council,
+
+10 See document A/2601.
