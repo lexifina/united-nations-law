@@ -1,0 +1,13 @@
+# S/RES/224 (1966): On admission of Botswana to membership in the United Nations
+
+Resolution 224 (1966) of 14 October 1966
+
+The Security Council,
+
+Having examined the application of Botswana for admission to the United Nations, 24
+
+Recommends to the General Assembly that Botswana be admitted to membership in the United Nations.
+
+Adopted unanimously at the 1306th meeting.
+
+24 Ibid., Supplement for July, August and September 1966, document S/7518.
