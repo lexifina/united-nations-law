@@ -38,6 +38,8 @@ Mindful that United Nations visiting missions provide an effective means of asce
 
 3. Reiterates the view that such factors as territorial! size, geographical location, size of population and limited natural resources should in no way delay the speedy exercise by the people of the Territory of their inalienable right to self-determination and independence in conformity with the Declaration, which fully applies to the British Virgin Islands;
 
+4. Reiterates that it is the responsibility of the United Kingdom of Great Britain and Northern Ireland, as the administering Power, to create such conditions in the Tertory, ritory as will enable the people of the British Virgin Islands to exercise freely and without interference their inalienable right to self-determination and independence in accordance with resolution 1514 (XV) and all other relevant resolutions of the General Assembly
+
 5. Reaffirms that it is ultimately for the people of the British Virgin Islands themselves to determine freely their future political status in accordance with the relevant provisions of the Charter of the United Nations and the Declaration and, in that connection, reaffirms the importance of fostering an awareness among the people of the Territory of the possibilities open to them in the exercise of their right to self-determination;
 
 6. Calls upon the administering Power, in co-operation with the Government of the British Virgin Islands, to intensify its efforts to broaden the base of the economy of the
@@ -59,5 +61,3 @@ Mindful that United Nations visiting missions provide an effective means of asce
 Footnotes
 
 35 [bid., chaps. If and IX.
-
-4. Reiterates that it is the responsibility of the United Kingdom of Great Britain and Northern Ireland, as the administering Power, to create such conditions in the Tertory, ritory as will enable the people of the British Virgin Islands to exercise freely and without interference their inalienable right to self-determination and independence in accordance with resolution 1514 (XV) and all other relevant resolutions of the General Assembly
