@@ -1,0 +1,13 @@
+# S/RES/230 (1966): On admission of Barbados to membership in the United Nations
+
+Resolution 230 (1966) of 7 December 1966
+
+The Security Council,
+
+Having examined the application of Barbados for admission to the United Nations, 26
+
+Recommends to the General Assembly that Barbados be admitted to membership in the United Nations.
+
+Adopted unanimously at the 1330th meeting.
+
+26 Ibid., document S/7607.
