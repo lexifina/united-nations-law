@@ -1,0 +1,11 @@
+# S/RES/744 (1992): On admission of the Republic of San Marino to membership in the United Nations
+
+Resolution 744 (1992) of 25 February 1992
+
+The Security Council,
+
+Having examined the application of the Republic of San Marino for admission to the United Nations, 391
+
+Recommends to the General Assembly that the Republic of San Marino be admitted to membership in the United Nations.
+
+Adopted without a vote at the 3056th meeting
