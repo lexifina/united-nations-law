@@ -42,6 +42,8 @@ Underlining the obligation that Governments have to promote and protect human ri
 
 4. Considers that international cooperation in this field should make an effective and practical contribution to the urgent task of preventing mass and flagrant violations of human rights, to the promotion of human rights and fundamental freedoms for all and to the strengthening of international peace and security; zation of all human rights and fundamental freedoms, as legitimate concerns of the world community, should be guided by the principles of non-selectivity, impartiality and objectivity and should not be used for political ends;
 
+5. Affirms that the promotion, protection and full reali-
+
 6. Expresses its conviction that an unbiased and fair approach to human rights issues contributes to the promotion of international cooperation as well as to the effective promotion, protection and realization of human rights and fundamental freedoms;
 
 7. Underlines, in this context, the continuing need for impartial and objective information on the political, economic and social situations and events of all countries;
@@ -57,7 +59,3 @@ Underlining the obligation that Governments have to promote and protect human ri
 75th plenary meeting
 
 17 December 1991
-
-Footnotes
-
-5. Affirms that the promotion, protection and full reali-
