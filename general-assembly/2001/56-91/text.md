@@ -1,0 +1,19 @@
+# A/RES/56/91: Observer status for the International Hydrographic Organization in the General Assembly
+
+Resolution adopted by the General Assembly
+
+[on the report of the Sixth Committee (A/56/597 and Corr.1)]
+
+56/91. Observer status for the International Hydrographic Organization in the General Assembly
+
+The General Assembly,
+
+Wishing to promote cooperation between the United Nations and the International Hydrographic Organization,
+
+1. Decides to invite the International Hydrographic Organization to participate in its sessions and its work in the capacity of observer;
+
+2. Requests the Secretary-General to take the necessary action to implement the present resolution.
+
+85th plenary meeting
+
+12 December 2001
