@@ -1,0 +1,11 @@
+# S/RES/351 (1974): On admission of Bangladesh to membership in the United Nations
+
+Resolution 351 (1974) of 10 June 1974
+
+The Security Council,
+
+Having examined the application of the People’s Republic of Bangladesh for admission to membership in the United Nations,
+
+Recommends to the Genera] Assembly that the People’s Republic of Bangladesh be admitted to membership in the United Nations
+
+Adopted without a vote at the 1776th meeting.
