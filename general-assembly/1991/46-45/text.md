@@ -38,6 +38,8 @@ Having considered the report of the Committee on the Peaceful Uses of Outer Spac
 
 (c) Continue, through its working group, its consideration of the legal aspects related to the application of the principle that the exploration and utilization of outer space should be carried out for the benefit and in the interests of all States, taking into particular account the needs of developing countries; concerning the organization of work in the Legal Subcom-
 
+5. Endorses the recommendations of the Committee (6) Data banks at the national and regional levels 19. Requests the Secretary-General to report to the
+
 6. Notes that the Scientific and Technical Subcommittee of the Committee on the Peaceful Uses of Outer Space, at its twenty-eighth session, continued its work as mandated by the General Assembly in its resolution 45/72;'! 7. Endorses the recommendations of the Committee that the Scientific and Technical Subcommittee, at its twenty-ninth session, taking into account the concerms of all countries, particularly those of developing countries,
 
 (a) Consider the following items on a priority basis: (i) United Nations Programme on Space Applications and the coordination of space activities within the United Nations system;
@@ -127,7 +129,3 @@ States, should be invited to arrange a symposium, with as wide a participation a
 66th plenary meeting
 
 9 December 1991
-
-Footnotes
-
-5. Endorses the recommendations of the Committee (6) Data banks at the national and regional levels 19. Requests the Secretary-General to report to the
