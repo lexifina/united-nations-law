@@ -1,0 +1,13 @@
+# S/RES/382 (1975): On admission of Suriname to membership in the United Nations
+
+Resolution 382 (1975) of 1 December 1975
+
+The Security Council,
+
+Having examined the application of Surinam 53 for admission to the United Nations,
+
+Recommends to the General Assembly that Surinam be admitted to membership in tic United Nations.
+
+Adopted unanimously at the I858th meeting.
+
+53 Official Records of the Security Council. Thirtieth Year, Supplement for October. November and December 1975, document S/11884
