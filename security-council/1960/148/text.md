@@ -1,0 +1,13 @@
+# S/RES/148 (1960): On admission of Niger to membership in the United Nations
+
+148 (1960). Resolution of 23 August 1960 [S/4460]
+
+The Security Council,
+
+Having examined the application of the Republic of the Niger, 24
+
+Recommends to the General Assembly that the Republic of the Niger be admitted to membership in the United Nations.
+
+Adopted unanimously at the 891st meeting.
+
+24 Ibid,, document $/4429.
