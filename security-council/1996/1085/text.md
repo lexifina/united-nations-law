@@ -1,0 +1,11 @@
+# S/RES/1085 (1996): On extension of the mandate of the UN Support Mission in Haiti
+
+RESOLUTION 1085 (1996)
+
+Adopted by the Security Council at its 3719th meeting, on 29 November 1996 The Security Council,
+
+Reaffirming its resolution 1063 (1996) which established the United Nations Support Mission in Haiti (UNSMIH),
+
+1. Decides to extend UNSMIH’s mandate for an additional period terminating on 5 December 1996;
+
+2. Decides to remain actively seized of the matter. -----
