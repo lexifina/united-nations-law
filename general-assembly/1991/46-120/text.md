@@ -34,6 +34,8 @@ Underlining the need for further coordinated and concerted action in promoting r
 
 2. Once again calls upon all States to pay due attention to these norms and standards in developing national and regional strategies for their practical implementation and to spare no effort in providing for effective legislative and other mechanisms and procedures, as well as for adequate financial resources to ensure more effective implementation of these norms and standards; dissemination of the texts of international instruments in this field;
 
+3. Calls upon all States to ensure the widest possible
+
 4. Endorses Economic and Social Council resolution 1991/15 of 30 May 1991 concerning the implementation of United Nations standards and norms in crime prevention and criminal justice;
 
 5. Recalls its resolution 45/155 of 18 December 1990 and takes note of Commission on Human Rights resolution 1991/30 of S March 1991, in which the Commission recommended that the Preparatory Committee for the World Conference on Human Rights should pay particular attention to the effective implementation of existing standards and instruments in the field of human rights;
@@ -57,7 +59,3 @@ Underlining the need for further coordinated and concerted action in promoting r
 75th plenary meeting
 
 17 December 1991
-
-Footnotes
-
-3. Calls upon all States to ensure the widest possible
