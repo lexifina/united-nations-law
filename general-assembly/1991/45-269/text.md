@@ -40,6 +40,8 @@ Mindful of the fact that it is essential to provide the Verification Mission wit
 
 4. Decides also to appropriate to the Special Account an amount of 49,467,000 United States dollars gross, inclusive of the amount of 10 million dollars authorized by the Advisory Committee under the terms of General Assembly resolution 44/203 of 21 December 1989, for the operation of the Verification Mission for the period from 1 June to 31 December 1991; mentioned period among Member States in accordance with the composition of groups set out in paragraphs 3 and 4 of General Assembly resolution 43/232 of 1 March 1989, as adjusted by the Assembly in its resolution 44/192 B of 21 December 1989, and taking into account the scale of assessments for the years 1989, 1990 and 1991,;'8
 
+5. Decides further, as an ad hoc arrangement, to apportion the amount of 49,467,000 dollars gross for the above-
+
 6. Decides that, in accordance with the provisions of its resolution 973 (X) of 15 December 1955, there shall be set off against the apportionment among Member States, as provided for in paragraph 5 of the present resolution, their respective share in the Tax Equalization Fund of the estimated staff assessment income of 334,100 dollars approved for the period from 1 June to 31 December 1991, inclusive;
 
 7. Decides also, having reviewed its decision as contained in paragraph 3 of its resolution 45/246 of 21 December 1990 in the light of paragraphs 10 and 23 of the report of the Advisory Committee, that there shall be set off against the apportionment among Member States, as provided for in paragraph 5 of the present resolution, their respective share in the projected surplus of 1,421,658 dollars gross (1,351,258 dollars net) for the period from 3 January 1989 to 31 May 1991, inclusive;
@@ -65,5 +67,3 @@ Footnotes
 30 See A/C.5/45/76, annex.
 
 3! Official Records of the General Assembly, Forty-fifth Session, Fifth Committee, 63rd meeting, and corrigendum
-
-5. Decides further, as an ad hoc arrangement, to apportion the amount of 49,467,000 dollars gross for the above-
