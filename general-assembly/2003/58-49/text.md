@@ -1,0 +1,59 @@
+# A/RES/58/49: Nuclear-weapon-free southern hemisphere and adjacent areas
+
+Resolution adopted by the General Assembly on 8 December 2003
+
+[on the report of the First Committee (A/58/462)]
+
+58/49. Nuclearweaponfree southern hemisphere and adjacent areas
+
+The General Assembly,
+
+Recalling its resolutions 51/45 B of 10 December 1996, 52/38 N of 9 December 1997, 53/77 Q of 4 December 1998, 54/54 L of 1 December 1999, 55/33 I of 20 November 2000, 56/24 G of 29 November 2001 and 57/73 of 22 November 2002,
+
+Welcoming the adoption by the Disarmament Commission at its 1999 substantive session of a text entitled "Establishment of nuclearweaponfree zones on the basis of arrangements freely arrived at among the States of the region concerned",
+
+Determined to pursue the total elimination of nuclear weapons,
+
+Determined also to continue to contribute to the prevention of the proliferation of nuclear weapons in all its aspects and to the process of general and complete disarmament under strict and effective international control, in particular in the field of nuclear weapons and other weapons of mass destruction, with a view to strengthening international peace and security, in accordance with the purposes and principles of the Charter of the United Nations,
+
+Recalling the provisions on nuclearweaponfree zones of the Final Document of the Tenth Special Session of the General Assembly, the first special session devoted to disarmament,
+
+Stressing the importance of the treaties of Tlatelolco,
+
+Rarotonga,
+
+Bangkok
+
+and Pelindaba
+
+establishing nuclearweaponfree zones, as well as the Antarctic Treaty,
+
+to, inter alia, achieve a world entirely free of nuclear weapons,
+
+Underlining the value of enhancing cooperation among the nuclearweaponfreezone treaty members by means of mechanisms such as joint meetings of States parties, signatories and observers to those treaties,
+
+Recalling the applicable principles and rules of international law relating to the freedom of the high seas and the rights of passage through maritime space, including those of the United Nations Convention on the Law of the Sea,
+
+1. Welcomes the continued contribution that the Antarctic Treaty and the treaties of Tlatelolco, Rarotonga, Bangkok and Pelindaba are making towards freeing the southern hemisphere and adjacent areas covered by those treaties from nuclear weapons;
+
+2. Also welcomes the ratification by all original parties of the Treaty of Rarotonga, and calls upon eligible States to adhere to the treaty and the protocols thereto;
+
+3. Further welcomes the efforts towards the completion of the ratification process of the Treaty of Pelindaba, and calls upon the States of the region that have not yet done so to sign and ratify the treaty, with the aim of its early entry into force;
+
+4. Calls upon all concerned States to continue to work together in order to facilitate adherence to the protocols to nuclearweaponfreezone treaties by all relevant States that have not yet done so;
+
+5. Welcomes the steps taken to conclude further nuclearweaponfreezone treaties on the basis of arrangements freely arrived at among the States of the region concerned, and calls upon all States to consider all relevant proposals, including those reflected in its resolutions on the establishment of nuclearweaponfree zones in the Middle East and South Asia;
+
+6. Affirms its conviction of the important role of nuclearweaponfree zones in strengthening the nuclear nonproliferation regime and in extending the areas of the world that are nuclearweaponfree, and, with particular reference to the responsibilities of the nuclearweapon States, calls upon all States to support the process of nuclear disarmament and to work for the total elimination of all nuclear weapons;
+
+7. Calls upon the States parties and signatories to the treaties of Tlatelolco, Rarotonga, Bangkok and Pelindaba, in order to pursue the common goals envisaged in those treaties and to promote the nuclearweaponfree status of the southern hemisphere and adjacent areas, to explore and implement further ways and means of cooperation among themselves and their treaty agencies;
+
+8. Welcomes the vigorous efforts being made among States parties and signatories to those treaties to promote their common objectives, and considers that an international conference of States parties and signatories to the nuclearweaponfreezone treaties might be held to support the common goals envisaged in those treaties;
+
+9. Encourages the competent authorities of the nuclearweaponfreezone treaties to provide assistance to the States parties and signatories to those treaties so as to facilitate the accomplishment of these goals;
+
+10. Decides to include in the provisional agenda of its fiftyninth session the item entitled "Nuclearweaponfree southern hemisphere and adjacent areas".
+
+71st plenary meeting
+
+8 December 2003
