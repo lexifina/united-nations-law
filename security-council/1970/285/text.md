@@ -1,0 +1,7 @@
+# S/RES/285 (1970): On withdrawal of Israeli armed forces from Lebanon
+
+Resolution 285 (1970) of 5 September 1970
+
+The Security Council Demands the complete and immediate withdrawal of all Israeli armed forces from Lebanese territory
+
+Adopted at the 1551st meeting by 14 votes to none, with 1 abstention (United States of America).
