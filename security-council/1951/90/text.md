@@ -1,0 +1,9 @@
+# S/RES/90 (1951): Removing the item "Complaint of aggression upon the Republic of Korea" from the list of matters of which the Council is seized
+
+90 (1951). Resolution of 31 January 1951 [S/1995]
+
+The Security Council
+
+Resolves to remove the item “Complaint of aggression upon the Republic of Korea” from the list of matters of which the Council is seized.
+
+Adopted unanimously at the 531st meeting.
