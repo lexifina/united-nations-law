@@ -80,6 +80,8 @@ Principle 7
 
 1. States should prohibit by law any act contrary to the rights and duties contained in these principles, make any such act subject to appropriate sanctions and conduct impartial investigations upon complaints.
 
+2. Officials who have reason to believe that a violation of this Body of Principles has occurred or is about to occur shall report the matter to their superior authorities and, where necessary, to other appropriate authorities or organs vested with reviewing or remedial powers.
+
 3. Any other person who has ground to believe that a violation of this Body of Principles has occurred or is about to occur shall have the right to report the matter to the superiors of the officials involved as well as to other appropriate authorities or organs vested with reviewing or remedial powers.
 
 Principle 8
@@ -275,5 +277,3 @@ Resolution 22 A (I). 56 A/C.6/43/L.9. 7 Ibid., para. 4.
 * The term “cruel, inhuman or degrading treatment or punishment” should be interpreted so as 10 extend the widest possible protection against abuses, whether physical or mental, including the holding of a detained or imprisoned person in conditions which deprive him, temporarily or permanently, of the use of any of his natural senses, such as sight or hearing, or of his awareness of place and the passing of time.
 
 58 See resolution 2200 A (XXD), annex.
-
-2. Officials who have reason to believe that a violation of this Body of Principles has occurred or is about to occur shall report the matter to their superior authorities and, where necessary, to other appropriate authorities or organs vested with reviewing or remedial powers.
