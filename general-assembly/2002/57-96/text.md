@@ -1,0 +1,35 @@
+# A/RES/57/96: Report of the Conference on Disarmament
+
+Resolution adopted by the General Assembly
+
+[on the report of the First Committee (A/57/512)]
+
+57/96. Report of the Conference on Disarmament
+
+The General Assembly,
+
+Having considered the report of the Conference on Disarmament,
+
+Convinced that the Conference on Disarmament, as the single multilateral disarmament negotiating forum of the international community, has the primary role in substantive negotiations on priority questions of disarmament,
+
+Recognizing the need to conduct multilateral negotiations with the aim of reaching agreement on concrete issues for negotiation,
+
+Recalling, in this respect, that the Conference has a number of urgent and important issues for negotiation,
+
+1. Reaffirms the role of the Conference on Disarmament as the single multilateral disarmament negotiating forum of the international community;
+
+2. Urges the Conference to fulfil that role in the light of the evolving international situation, with a view to making early substantive progress on priority items on its agenda;
+
+3. Welcomes the strong collective interest of the Conference in commencing substantive work as soon as possible during its 2003 session;
+
+4. Also welcomes the decision of the Conference to request its current President and the incoming President to conduct appropriate consultations during the intersessional period and, if possible, make recommendations, taking into account all existing proposals and views presented and discussions held in the 2002 session to achieve this goal, as expressed in paragraph 43 of its report;1
+
+5. Requests the Secretary-General to continue to ensure the provision to the Conference of adequate administrative, substantive and conference support services;
+
+6. Requests the Conference to submit a report on its work to the General Assembly at its fifty-eighth session;
+
+7. Decides to include in the provisional agenda of its fifty-eighth session the item entitled "Report of the Conference on Disarmament".
+
+57th plenary meeting
+
+22 November 2002
