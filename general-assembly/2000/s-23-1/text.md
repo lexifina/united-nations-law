@@ -1,0 +1,15 @@
+# A/RES/S-23/1: Credentials of representatives to the 23rd special session of the General Assembly
+
+RESOLUTION ADOPTED BY THE GENERAL ASSEMBLY
+
+[without reference to a Main Committee (A/S-23/7)]
+
+S-23/1. Credentials of representatives to the twenty-third special session of the General Assembly
+
+The General Assembly,
+
+Having considered the report of the Credentials Committee and the recommendation contained therein, Approves the report of the Credentials Committee.
+
+8th plenary meeting
+
+8 June 2000
