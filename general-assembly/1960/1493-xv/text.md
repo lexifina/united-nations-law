@@ -1,0 +1,27 @@
+# A/RES/1493(XV): Representation of China in the United Nations
+
+1493(XV). Representation of China in the United Nations
+
+The General Assembly
+
+1. Decides to reject the request of the Union of Soviet Socialist Republics! for the inclusion in the agenda of its fifteenth regular session of the item entitled “Representation of China-in the United Nations’;
+
+2. Decides not to consider, at its fifteenth regular session, any proposals to exclude the representatives of the Government of the Republic of China or to seat representatives of the Central People’s Government of the People’s Republic of China.
+
+895th plenary meeting,
+
+& October 1960.
+
+Decision taken by the General Assembly on the recommendation of the General Committee
+
+Resumption of the fifteenth session
+
+At its 948th plenary meeting on 15 December 1960, the General Assembly, on the recommendation of the General Committee, decided to its fifteenth session on 20 December 1960 and to resume the session on 7 March 1961.
+
+ol
+
+Footnotes
+
+1 Official Records of the General Assembly, Fifteenth Session, Annexes, agenda item 8, document A/4474.
+
+2 Jbid., document A/4634.
