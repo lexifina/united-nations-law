@@ -1,0 +1,11 @@
+# S/RES/13 (1946): On admission of Siam (Thailand) to membership in the United Nations
+
+13 (1946). Resolution of 12 December 1946
+
+The Security Council,
+
+Having taken note of the unanimous approval by its members of the application of Siam for membership in the United Nations,
+
+Recommends to the General Assembly that it admit Siam to membership in the United Nations.
+
+Adopted unanimously at the 83rd meeting.
