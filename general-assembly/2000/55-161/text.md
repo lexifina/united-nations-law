@@ -1,0 +1,19 @@
+# A/RES/55/161: Observer status for the Economic Community of Central African States in the General Asembly
+
+Resolution adopted by the General Assembly
+
+[on the report of the Sixth Committee (A/55/648)]
+
+55/161. Observer status for the Economic Community of Central African States in the General Assembly
+
+The General Assembly,
+
+Wishing to promote cooperation between the United Nations and the Economic Community of Central African States,
+
+1. Decides to invite the Economic Community of Central African States to participate in the sessions and the work of the General Assembly in the capacity of observer;
+
+2. Requests the Secretary-General to take the necessary action to implement the present resolution.
+
+84th plenary meeting
+
+12 December 2000
