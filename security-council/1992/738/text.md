@@ -1,0 +1,13 @@
+# S/RES/738 (1992): On admission of the Republic of Tajikistan to membership in the United Nations
+
+Resolution 738 (1992) of 29 January 1992
+
+The Security Council,
+
+Having examined the application of the Republic of Tajikistan for admission to the United Nations, 380
+
+Recommends to the General Assembly that the Republic
+
+of Tajikistan be admitted to membership in the United Nations.
+
+Adopted without a vate ai the 3044th meeting.
