@@ -1,0 +1,11 @@
+# S/RES/753 (1992): On admission of Croatia to membership in the United Nations
+
+Resolution 753 (1992) of 18 May 1992
+
+The Security Council,
+
+Having examined the application of the Republic of Croatia for admission to the United Nations, 394
+
+Recommends to the General Assembly that the Republic of Croatia be admitted to membership in the United Nations.
+
+Adopted without a vote at the 3076th meeting.
