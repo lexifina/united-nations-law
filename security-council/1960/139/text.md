@@ -1,0 +1,13 @@
+# S/RES/139 (1960): On admission of the Federation of Mali to membership in the United Nations
+
+139 (1960). Resolution of 28 June 1960 [8/4357]
+
+The Security Council,
+
+Having examined the application of the Federation of Mali, 18
+
+Recommends to the General Assembly that the Federation of Mali be admitted to membership in the United Nations.
+
+Adopted unanimously at the 869th meeting.
+
+18 Ibid, document S/4347.
