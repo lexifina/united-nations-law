@@ -40,6 +40,8 @@ Amendments to the Staff Regulations of the United Nations 1. Paragraphs 1 and 3 
 
 “1. The Administrator of the United Nations Development Programme, having a status equivalent to that of the executive head of a major specialized agency, shall receive a salary of $US 74,800 per year, an Under-Secretary-General shall receive a salary of $US 59,250 per year and an Assistant Secretary-General shall receive a salary of $US 53,250 per year subject to the staff assessment plan provided in staff regulation 3.3 and to post adjustments wherever applied. If otherwise eligible, they shall receive the allowances which are available to staff members generally.”
 
+2. In reguiation 3.4: (a) (i) of article II] (Salaries and related allowances), “$300” shall be replaced by “$450”.
+
 “3. Except as provided in paragraph 6 of the present annex, the salary scales for staff members in the Director
 
 “(In US doliars)
@@ -81,7 +83,5 @@ Footnotes
 55 A/9709.
 
 58 A/9919.
-
-2. In reguiation 3.4: (a) (i) of article II] (Salaries and related allowances), “$300” shall be replaced by “$450”.
 
 87 A/9709/Add.1. and Principal Officer category and in the Professional category shall be as follows (subject to the staff assessment plan provided in staff regulation 3.3 and to post adjustments wherever applied):
