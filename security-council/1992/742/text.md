@@ -1,0 +1,11 @@
+# S/RES/742 (1992): On admission of the Republic of Azerbaijan to membership in the United Nations
+
+Resolution 742 (1992) of 14 February 1992
+
+The Security Council,
+
+Having examined the application of the Azerbaijani Republic for admission to the United Nations, 389
+
+Recommends to the General Assembly that the Azerbaijani Republic be admitted to membership in the United Nations.
+
+Adopted without a vote at the 3052nd meeting
