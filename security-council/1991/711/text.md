@@ -1,0 +1,9 @@
+# S/RES/711 (1991): On admission of Lithuania to membership in the United Nations
+
+Resolution 711 (1991) of 12 September 1991 The Security Council,
+
+Having examined the application of the Republic of Lithuania for admission to the United Nations, 211
+
+Recommends to the General Assembly that the Republic of Lithuania be admitted to membership in the United Nations.
+
+Adopted without a vote at the 3007th meeting
