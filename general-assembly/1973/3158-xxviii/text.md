@@ -1,0 +1,31 @@
+# A/RES/3158(XXVIII): Question of the Seychelles
+
+3158(XXVIII). Question of the Seychelles
+
+The General Assembly,
+
+Having considered the question of the Seychelles,
+
+Having examined the relevant chapters of the report of the Special Committee on the Situation with regard to the Implementation of the Declaration on the Granting of Independence to Colonial Countries and Peoples,5?
+
+Recalling its resolution 1514 (XV) of 14 December 1960, containing the Declaration on the Granting of Independence to Colonial Countries and Peoples, and its resolution 2621 (XXV) of 12 October 1970, containing the programme of action for the full implementation of the Declaration,
+
+Recalling also its resolutions 2985 (XXVII) of 14 December 1972 concerning the question,
+
+Reaffirming that the Seychelles should accede to independence without any prejudice to their territorial integrity,
+
+Deploring that it has not been possible to send a special mission of the United Nations to the Territory, as envisaged under General Assembly resolution 2866 (XXVI) of 20 December 1971,
+
+i. Reaffirms the inalienable right of the people of the Seychelles to self-determination and independence in conformity with General Assembly resolution 1514 (XV), and calls upon the Government of the United Kingdom of Great Britain and Northern Ireland, as the administering Power, to take all necessary measures to enable the people to exercise that right without further delay;
+
+2. Requests the administering Power, in accordance with the provisions of the relevant resolutions of the General Assembly, to receive the special mission of the United Nations envisaged under resolution 2866 (XXVI) and to make the necessary arrangements, in consultation with the special mission, for the holding as soon as practicable of a referendum on the future status of the Territory;
+
+3. Requests the Special Committee on the Situation with regard to the Implementation of the Declaration on the Granting of Independence to Colonial Countries and Peoples to continue its examination of the question, including in particular the dispatch of the special mission referred to above, and to report thereon to the General Assembly at its twenty-ninth session.
+
+2202nd plenary meeting
+
+14 December 1973
+
+Footnotes
+
+“81 [bid., chaps. II, V and X.
