@@ -1,0 +1,11 @@
+# S/RES/116 (1956): On admission of Tunisia to membership in the United Nations
+
+116 (1956). Resolution of 26 July 1956 [S/3629]
+
+The Security Council, Having examined the application of Tunisia, 16
+
+Recommends to the General Assembly that Tunisia be admitted to membership in the United Nations.
+
+Adopted unanimously at the 732nd meeting.
+
+16 Ibid, document S/3622.
