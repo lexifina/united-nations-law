@@ -1,0 +1,21 @@
+# A/RES/55/229: Review of the rates of reimbursement to the Governments of troop-contributing States
+
+Resolution adopted by the General Assembly
+
+[on the report of the Fifth Committee (A/55/534)]
+
+55/229. Review of the rates of reimbursement to the Governments of troop-contributing States
+
+The General Assembly,
+
+Having considered the report of the Secretary-General on the review of the rates of reimbursement to the Governments of troop-contributing States and the related report of the Advisory Committee on Administrative and Budgetary Questions,
+
+1. Takes note of the report of the Secretary-General on the review of the rates of reimbursement to the Governments of troop-contributing States and of the related report of the Advisory Committee on Administrative and Budgetary Questions;
+
+2. Decides to request the post-Phase V Working Group on reform procedures for determining reimbursement of contingent-owned equipment to consider the current methodology underlying the calculations of standard rates of reimbursement to troop-contributing States, including ways to produce timely and more representative data;
+
+3. Requests the post-Phase V Working Group to report on the results of the review to the General Assembly at its resumed fifty-fifth session through the Advisory Committee.
+
+89th plenary meeting
+
+23 December 2000
