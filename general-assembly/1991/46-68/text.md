@@ -220,6 +220,8 @@ Recalling the dispatch in 1979 of a United Nations visiting mission to the Terri
 
 1. Calls upon the administering Power to ensure that the presence of military bases and installations in the Territory should not constitute an obstacle to the implementation of the Declaration on the Granting of Independence to Colonial Countries and Peoples nor hinder the population of the Territory from exercising its right to self-determination and independence in conformity with the purposes and principles of the Charter of the United Nations; eration with the territorial Government, to expedite the transfer of land to the people of the Territory and to take the necessary steps to safeguard their property rights;
 
+2. Also calls upon the administering Power, in coop-
+
 3. Urges the administering Power to support measures by the territorial Government aimed at promoting growth in commercial fishing and agriculture;
 
 4. Notes that a period of twelve years has elapsed since a United Nations mission visited the Territory.
@@ -337,7 +339,3 @@ Recalling the dispatch in 1977 of a United Nations visiting mission to the Terri
 68th plenary meeting
 
 11 December 1991
-
-Footnotes
-
-2. Also calls upon the administering Power, in coop-
