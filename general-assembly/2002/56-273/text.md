@@ -1,0 +1,23 @@
+# A/RES/56/273: Standards of accommodation for air travel
+
+Resolution adopted by the General Assembly
+
+[on the report of the Fifth Committee (A/56/653/Add.1)]
+
+56/273. Standards of accommodation for air travel
+
+The General Assembly
+
+1. Takes note of the reports of the Secretary-General on standards of accommodation for air travel;
+
+2. Endorses the conclusions and recommendations of the Advisory Committee on Administrative and Budgetary Questions contained in its reports;
+
+3. Requests the Secretary-General to continue to submit annual reports on standards of accommodation for air travel to the General Assembly through the Advisory Committee;
+
+4. Calls upon the Secretary-General to improve coordination among the various departments in order to expedite settlement of travel reimbursement claims;
+
+5. Emphasizes that all travel reimbursement claims must, to the extent possible, be settled within 30 working days of their submission.
+
+97th plenary meeting
+
+27 March 2002
