@@ -1,0 +1,45 @@
+# A/RES/49/238: Respect for the privileges and immunities of officials of the United Nations and the specialized agencies and related organizations
+
+UNITED A
+
+NATIONS
+
+General Assembly
+
+Distr.
+
+GENERAL
+
+A/RES/49/238
+
+28 April 1995
+
+Forty-ninth session
+
+Agenda item 113 (c)
+
+RESOLUTION ADOPTED BY THE GENERAL ASSEMBLY
+
+[on the report of the Fifth Committee (A/49/802/Add.1)]
+
+49/238. Respect for the privileges and immunities of officials of the United Nations and the specialized agencies and related organizations
+
+The General Assembly,
+
+Reaffirming its previous resolutions on respect for the privileges and immunities of officials of the United Nations and the specialized agencies and related organizations,
+
+Acknowledging with satisfaction the adoption of the Convention on the Safety of United Nations and Associated Personnel, Resolution 49/59, annex.
+
+1. Takes note of the report by the Secretary-General on respect for the privileges and immunities of officials of the United Nations and the specialized agencies and related organizations; A/C.5/49/6 and Corr.1 and Add.1.
+
+2. Deplores the increasing risk confronting United Nations personnel, including those engaged in peace-keeping and humanitarian operations, as well as locally recruited staff, and in this regard welcomes the Ad Hoc Inter-Agency Meeting on Security Matters convened in New York from 16 to 19 May 1994 by the United Nations Security Coordinator and urges the Administrative Committee on Coordination to strengthen the cooperative inter-agency approach, which will ensure the safety and security of United Nations personnel system-wide;
+
+3. Welcomes the note by the Secretary-General on stress
+
+management A/C.5/49/56.
+
+and the proposals made in paragraph 10 thereof, and requests the Secretary-General to submit funding proposals, if necessary, in the context of the proposed programme budget for the biennium 1996-1997.
+
+99th plenary meeting
+
+31 March 1995
