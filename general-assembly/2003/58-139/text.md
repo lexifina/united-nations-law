@@ -1,0 +1,41 @@
+# A/RES/58/139: United Nations African Institute for the Prevention of Crime and the Treatment of Offenders
+
+Resolution adopted by the General Assembly on 22 December 2003
+
+[on the report of the Third Committee (A/58/499)]
+
+58/139. United Nations African Institute for the Prevention of Crime and the Treatment of Offenders
+
+The General Assembly,
+
+Recalling its resolution 57/172 of 18 December 2002 and all other relevant resolutions,
+
+Taking note of the report of the SecretaryGeneral,
+
+Bearing in mind the urgent need to establish effective crime prevention strategies for Africa, as well as the importance of law enforcement agencies and the judiciary at the regional and subregional levels,
+
+Noting that the financial situation of the United Nations African Institute for the Prevention of Crime and the Treatment of Offenders has greatly affected its capacity to deliver its services to African Member States in an effective and comprehensive manner,
+
+1. Commends the United Nations African Institute for the Prevention of Crime and the Treatment of Offenders for its efforts to promote and coordinate regional technical cooperation activities related to crime prevention and criminal justice systems in Africa;
+
+2. Commends the SecretaryGeneral for his efforts to mobilize the financial resources necessary to provide the Institute with the core professional staff required to enable it to function effectively in the fulfilment of its mandated obligations;
+
+3. Reiterates the need to strengthen further the capacity of the Institute to support national mechanisms for crime prevention and criminal justice in African countries;
+
+4. Urges the States members of the Institute to make every possible effort to meet their obligations to the Institute;
+
+5. Calls upon all Member States and nongovernmental organizations to adopt concrete practical measures to support the Institute in the development of the requisite capacity and to implement its programmes and activities aimed at strengthening crime prevention and criminal justice systems in Africa;
+
+6. Requests the SecretaryGeneral to intensify efforts to mobilize all relevant entities of the United Nations system to provide the necessary financial and technical support to the Institute to enable it to fulfil its mandate;
+
+7. Also requests the SecretaryGeneral to continue his efforts to mobilize the financial resources necessary to maintain the Institute with the core professional staff required to enable it to function effectively in the fulfilment of its mandated obligations;
+
+8. Calls upon the United Nations Crime Prevention and Criminal Justice Programme and the United Nations International Drug Control Programme to work closely with the Institute;
+
+9. Requests the SecretaryGeneral to enhance the promotion of regional cooperation, coordination and collaboration in the fight against crime, especially in its transnational dimension, which cannot be dealt with adequately by national action alone;
+
+10. Also requests the SecretaryGeneral to make concrete proposals, including the provision of additional core professional staff, to strengthen the programmes and activities of the Institute and to report to the General Assembly at its fiftyninth session on the implementation of the present resolution.
+
+77th plenary meeting
+
+22 December 2003
