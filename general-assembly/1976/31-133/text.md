@@ -62,6 +62,8 @@ COLLECTION OF CONTRIBUTIONS
 
 2. The Controller, in consultation with the Under-Secretary- General for Economic and Social Affairs and the Assistant Secretary-General for Social Development and Humanitarian Affairs, shall determine the responsibility and procedures for soliciting voluntary contributions to the Fund. ments, and may indicate the purposes and any action expected of the United Nations.
 
+3. Any prospective donor desiring to make a voluntars contribution to the Fund shall submit a written proposal ts the Secretary-General; the request for acceptance shouid contain all relevant information, including the amount of the proposed contribution, the currency and the timing of pay- 63 A/31/477.
+
 4. The proposal, with the comments, inter alia, of the Under-Secretary-General for Economic and Social Affairs and the Assistant Secretary-General for Social Development and Humanitarian Affairs, shall be forwarded to the Controller, who shall determine whether or not any proposed gift or donation might directly or indirectly involve additional financial liability for the Organization. Before acceptance of any gift or donation involving such liability, the Controller shall request and obtain the approval of the General Assembly through the Advisory Committee on Administrative and Budgetary Questions.
 
 5, The Controller shall acknowledge all pledges and shall determine the bank account or accounts in which contributions to the Fund should be deposited; he shall be responsible for collecting contributions and following up on payments of contributions pledged.
@@ -87,8 +89,6 @@ HI. REpoRTING
 The President of the General Assembly subsequently informed the Secretary-General that, in accordance with paragraph 3 of the above resolution, he had selected the following States as members of the Consultative Committee on the Voluntary Fund for the United Nations Decade for Women: GERMAN DEMOCRATIC REPUBLIC, JAMAICA, NIGERIA, PHILIP- PINES and UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND.
 
 Footnotes
-
-3. Any prospective donor desiring to make a voluntars contribution to the Fund shall submit a written proposal ts the Secretary-General; the request for acceptance shouid contain all relevant information, including the amount of the proposed contribution, the currency and the timing of pay- 63 A/31/477.
 
 64 United Nations, Treaty Series, vol. 429, p. 93.
 
