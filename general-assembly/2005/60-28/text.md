@@ -1,0 +1,19 @@
+# A/RES/60/28: Observer status for the Ibero-American Conference in the Reports, Letters of the Secretary-General Assembly
+
+Resolution adopted by the General Assembly on 23 November 2005
+
+[on the report of the Sixth Committee (A/60/534)]
+
+60/28. Observer status for the Ibero-American Conference in the General Assembly
+
+The General Assembly,
+
+Wishing to promote cooperation between the United Nations and the Ibero-American Conference,
+
+1. Decides to invite the Ibero-American Conference to participate in the sessions and the work of the General Assembly in the capacity of observer;
+
+2. Requests the Secretary-General to take the necessary action to implement the present resolution.
+
+53rd plenary meeting
+
+23 November 2005
