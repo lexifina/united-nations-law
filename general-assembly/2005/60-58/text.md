@@ -1,0 +1,55 @@
+# A/RES/60/58: Nuclear-weapon-free southern hemisphere and adjacent areas
+
+Resolution adopted by the General Assembly on 8 December 2005
+
+[on the report of the First Committee (A/60/463)]
+
+60/58. Nuclear-weapon-free southern hemisphere
+
+and adjacent areas
+
+The General Assembly,
+
+Recalling its resolutions 51/45 B of 10 December 1996, 52/38 N of 9 December 1997, 53/77 Q of 4 December 1998, 54/54 L of 1 December 1999, 55/33 I of 20 November 2000, 56/24 G of 29 November 2001, 57/73 of 22 November 2002, 58/49 of 8 December 2003 and 59/85 of 3 December 2004,
+
+Recalling also the adoption by the Disarmament Commission at its 1999 substantive session of a text entitled "Establishment of nuclear-weapon-free zones on the basis of arrangements freely arrived at among the States of the region concerned",
+
+Determined to pursue the total elimination of nuclear weapons,
+
+Determined also to continue to contribute to the prevention of the proliferation of nuclear weapons in all its aspects and to the process of general and complete disarmament under strict and effective international control, in particular in the field of nuclear weapons and other weapons of mass destruction, with a view to strengthening international peace and security, in accordance with the purposes and principles of the Charter of the United Nations,
+
+Recalling the provisions on nuclear-weapon-free zones of the Final Document of the Tenth Special Session of the General Assembly, the first special session devoted to disarmament,
+
+Stressing the importance of the treaties of Tlatelolco, Rarotonga, Bangkok and Pelindaba establishing nuclear-weapon-free zones, as well as the Antarctic Treaty, to, inter alia, achieve a world entirely free of nuclear weapons,
+
+Underlining the value of enhancing cooperation among the nuclear-weapon-free-zone treaty members by means of mechanisms such as joint meetings of States parties, signatories and observers to those treaties,
+
+Noting, in this context, that the first Conference of States Parties and Signatories to Treaties that Establish Nuclear-Weapon-Free Zones was held in Tlatelolco, Mexico, from 26 to 28 April 2005, on the eve of the 2005 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons,
+
+Recalling the applicable principles and rules of international law relating to the freedom of the high seas and the rights of passage through maritime space, including those of the United Nations Convention on the Law of the Sea,
+
+1. Welcomes the continued contribution that the Antarctic Treaty7 and the treaties of Tlatelolco,3 Rarotonga,4 Bangkok5 and Pelindaba6 are making towards freeing the southern hemisphere and adjacent areas covered by those treaties from nuclear weapons;
+
+2. Also welcomes the ratification by all original parties of the Treaty of Rarotonga, and calls upon eligible States to adhere to the treaty and the protocols thereto;
+
+3. Further welcomes the efforts towards the completion of the ratification process of the Treaty of Pelindaba, and calls upon the States of the region that have not yet done so to sign and ratify the treaty, with the aim of its early entry into force;
+
+4. Calls upon all concerned States to continue to work together in order to facilitate adherence to the protocols to nuclear-weapon-free-zone treaties by all relevant States that have not yet done so;
+
+5. Welcomes the steps taken to conclude further nuclear-weapon-free-zone treaties on the basis of arrangements freely arrived at among the States of the region concerned, and calls upon all States to consider all relevant proposals, including those reflected in its resolutions on the establishment of nuclear-weapon-free zones in the Middle East and South Asia;
+
+6. Also welcomes the ongoing efforts to establish a nuclear-weapon-free zone in Central Asia;
+
+7. Affirms its conviction of the important role of nuclear-weapon-free zones in strengthening the nuclear non-proliferation regime and in extending the areas of the world that are nuclear-weapon-free, and, with particular reference to the responsibilities of the nuclear-weapon States, calls upon all States to support the process of nuclear disarmament and to work for the total elimination of all nuclear weapons;
+
+8. Welcomes the progress made on increased collaboration within and between zones at the first Conference of States Parties and Signatories to Treaties that Establish Nuclear-Weapon-Free Zones, at which States reaffirmed their need to cooperate in order to achieve their common objectives;
+
+9. Congratulates the States parties and signatories to the treaties of Tlatelolco, Rarotonga, Bangkok and Pelindaba, as well as Mongolia, for their efforts to pursue the common goals envisaged in those treaties and to promote the nuclear-weapon-free status of the southern hemisphere and adjacent areas, and calls upon them to explore and implement further ways and means of cooperation among themselves and their treaty agencies;
+
+10. Encourages the competent authorities of the nuclear-weapon-free-zone treaties to provide assistance to the States parties and signatories to those treaties so as to facilitate the accomplishment of these goals;
+
+11. Decides to include in the provisional agenda of its sixty-first session the item entitled "Nuclear-weapon-free southern hemisphere and adjacent areas".
+
+61st plenary meeting
+
+8 December 2005
