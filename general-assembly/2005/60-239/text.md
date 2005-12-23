@@ -1,0 +1,23 @@
+# A/RES/60/239: Implementation of the recommendations of
+
+Resolution adopted by the General Assembly on 23 December 2005
+
+[on the report of the Fifth Committee (A/60/604)]
+
+60/239. Implementation of the recommendations of
+
+the Office of Internal Oversight Services on its
+
+management audit of the regional commissions
+
+The General Assembly,
+
+Recalling its resolution 59/271 of 23 December 2004,
+
+Having considered the report of the Secretary-General on the implementation of the recommendations of the Office of Internal Oversight Services on its management audit of the regional commissions,
+
+Takes note of the report of the Secretary-General on the implementation of the recommendations of the Office of Internal Oversight Services on its management audit of the regional commissions.1
+
+69th plenary meeting
+
+23 December 2005
