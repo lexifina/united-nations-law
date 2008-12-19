@@ -1,0 +1,35 @@
+# A/RES/63/206: External debt and development: towards a durable solution to the debt problems of developing countries
+
+Resolution adopted by the General Assembly on 19 December 2008
+
+[on the report of the Second Committee (A/63/412/Add.3)]
+
+63/206. External debt and development: towards a durable solution to the debt problems of developing countries
+
+The General Assembly,
+
+Recalling its resolutions 58/203 of 23 December 2003, 59/223 of 22 December 2004, 60/187 of 22 December 2005 and 61/188 of 20 December 2006, and 62/186 of 19 December 2007, entitled "External debt and development: towards a durable solution to the debt problems of developing countries",
+
+Recalling also the International Conference on Financing for Development and its outcome, which recognizes sustainable debt financing as an important element for mobilizing resources for public and private investment,
+
+Recalling further the United Nations Millennium Declaration adopted on 8 September 2000,
+
+Recalling the 2005 World Summit Outcome,
+
+Recalling also its resolution 60/265 of 30 June 2006 on follow-up to the development outcome of the 2005 World Summit, including the Millennium Development Goals and other internationally agreed development goals,
+
+Recalling further its resolution 57/270 B of 23 June 2003,
+
+1. Takes note of the report of the Secretary-General;
+
+2. Notes the deliberations held in the context of the preparatory process for the Follow-up International Conference on Financing for Development to Review the Implementation of the Monterrey Consensus, held in Doha from 29 November to 2 December 2008, at which the issue of "External debt and development: towards a durable solution to the debt problems of developing countries" was substantively addressed;
+
+3. Stresses the importance of the continued substantive consideration of the sub-item entitled "External debt and development: towards a durable solution to the debt problems of developing countries";
+
+4. Requests the Secretary-General to submit to the General Assembly at its sixty-fourth session a comprehensive report on the issue;
+
+5. Decides to include in the provisional agenda of its sixty-fourth session, under the item entitled "Macroeconomic policy questions", the sub-item entitled "External debt and development: towards a durable solution to the debt problems of developing countries".
+
+72nd plenary meeting
+
+19 December 2008
