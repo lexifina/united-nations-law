@@ -1,0 +1,37 @@
+# A/RES/63/208: Follow-up International Conference on Financing for Development to Review the Implementation of the Monterrey Consensus
+
+Resolution adopted by the General Assembly on 19 December 2008
+
+[on the report of the Second Committee (A/63/413 (Part II))]
+
+63/208. Follow-up International Conference on Financing for Development to Review the Implementation of the Monterrey Consensus
+
+The General Assembly,
+
+Recalling the International Conference on Financing for Development, held in Monterrey, Mexico, from 18 to 22 March 2002, and its resolutions 56/210 B of 9 July 2002, 57/250 of 20 December 2002, 57/270 B of 23 June 2003, 57/272 and 57/273 of 20 December 2002, 58/230 of 23 December 2003, 59/225 of 22 December 2004, 60/188 of 22 December 2005, 61/191 of 20 December 2006 and 62/187 of 19 December 2007, as well as Economic and Social Council resolutions 2002/34 of 26 July 2002, 2003/47 of 24 July 2003, 2004/64 of 16 September 2004, 2006/45 of 28 July 2006, 2007/30 of 27 July 2007 and 2008/14 of 24 July 2008,
+
+Recalling also the 2005 World Summit Outcome,
+
+Recalling further its resolution 60/265 of 30 June 2006 on the follow-up to the development outcome of the 2005 World Summit, including the Millennium Development Goals and the other internationally agreed development goals, and its resolution 61/16 of 20 November 2006 on the strengthening of the Economic and Social Council,
+
+Taking note of the report of the Secretary-General,
+
+Taking note also of the summary by the President of the General Assembly of the High-level Dialogue on Financing for Development, held in New York from 23 to 25 October 2007,
+
+Taking note further of the summary by the President of the Economic and Social Council of the special high-level meeting of the Council with the Bretton Woods institutions, the World Trade Organization and the United Nations Conference on Trade and Development, held in New York on 14 April 2008,
+
+Welcoming with appreciation the efforts undertaken by the Government of Qatar to organize the Follow-up International Conference on Financing for Development to Review the Implementation of the Monterrey Consensus,
+
+Welcoming the work undertaken by the President of the General Assembly during the sixty-second session of the Assembly, by means of direct intergovernmental consultations of the whole, with the participation of all Member States and the major institutional stakeholders involved in the financing for development process, on all issues related to the Review Conference, and taking note of the summaries of those consultations,
+
+1. Notes the deliberations held in the context of the preparatory process for the Follow-up International Conference on Financing for Development to Review the Implementation of the Monterrey Consensus, held in Doha from 29 November to 2 December 2008;
+
+2. Stresses the importance of continued discussions on the issue of financing for development;
+
+3. Requests the Secretary-General to report to the General Assembly at its sixty-fourth session on the progress made in the implementation of the Monterrey Consensus of the International Conference on Financing for Development;
+
+4. Decides to include in the provisional agenda of its sixty-fourth session an item entitled "Follow-up to and implementation of the outcome of the 2002 International Conference on Financing for Development and the 2008 Review Conference".
+
+72nd plenary meeting
+
+19 December 2008
