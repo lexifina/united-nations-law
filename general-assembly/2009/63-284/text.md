@@ -1,0 +1,35 @@
+# A/RES/63/284: Timely submission of documents
+
+Resolution adopted by the General Assembly on 30 June 2009
+
+[on the report of the Fifth Committee (A/63/638/Add.1)]
+
+63/284. Timely submission of documents
+
+The General Assembly,
+
+Recalling section IV, paragraph 12, of its resolution 63/248 of 24 December 2008,
+
+Having considered the report of the Secretary-General on action taken to improve the timely submission of documents for the Fifth Committee
+
+and the related reports of the Committee on Conferences
+
+and the Advisory Committee on Administrative and Budgetary Questions,
+
+1. Takes note of the report of the Secretary-General on action taken to improve the timely submission of documents for the Fifth Committee;
+
+2. Welcomes the report of the Committee on Conferences;
+
+3. Reiterates the importance of the timely issuance of documents for the Fifth Committee;
+
+4. Welcomes the progress achieved so far by the task force concerning the timely issuance of documents for the Fifth Committee on peacekeeping financing;
+
+5. Notes with concern the lack of conference services being provided to the Human Rights Council, and requests the Secretary-General to ensure that the Council, as a subsidiary body of the General Assembly, is provided with all necessary conference services to support its activities, including the universal periodic review;
+
+6. Requests the Secretary-General to entrust the Office of Internal Oversight Services with a review of the circumstances that led to insufficient conference services being put at the disposal of the Human Rights Council in 2009 and to submit its recommendations to the General Assembly at the main part of its sixty-fourth session in order to avoid similar situations;
+
+7. Also requests the Secretary-General to maintain the support to major groups participating in the 2009 substantive session of the Economic and Social Council, to be held in Geneva.
+
+93rd plenary meeting
+
+30 June 2009
