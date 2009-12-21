@@ -1,0 +1,31 @@
+# A/RES/64/220: Operational activities for development of the United Nations system
+
+Resolution adopted by the General Assembly on 21 December 2009
+
+[on the report of the Second Committee (A/64/425/Add.1)]
+
+64/220. Operational activities for development of the
+
+United Nations system
+
+The General Assembly,
+
+Recalling its resolution 62/208 of 19 December 2007 on the triennial comprehensive policy review of operational activities for development of the United Nations system,
+
+Reaffirming the importance of the triennial comprehensive policy review of operational activities for development, through which the General Assembly establishes key system-wide policy orientations for development cooperation and country-level modalities of the United Nations system,
+
+Recalling the role of the Economic and Social Council in providing coordination and guidance to the United Nations system to ensure that those policy orientations are implemented on a system-wide basis in accordance with General Assembly resolution 62/208,
+
+1. Takes note of the report of the Secretary-General on the comprehensive statistical analysis of the financing of operational activities for development of the United Nations system for 2007, and notes the progress made in broadening and improving the reporting, in line with paragraph 28 of its resolution 62/208;
+
+2. Also takes note of the report on the activities of the United Nations Development Fund for Women;
+
+3. Further takes note of the report of the Joint Inspection Unit on the national execution of technical cooperation projects, and of the comments of the Secretary-General and the member organizations of the United Nations system thereon;
+
+4. Takes note of Economic and Social Council decision 2009/214 of 22 July 2009 on operational activities for development and its resolution 2009/1 of 22 July 2009 on progress in the implementation of General Assembly resolution 62/208, and expresses appreciation for the guidance provided by the Council on the further implementation of resolution 62/208 as contained therein;
+
+5. Recalls General Assembly resolution 63/232 of 19 December 2008, in which it decided to hold its next comprehensive policy review of operational activities for development of the United Nations system in 2012 and subsequent reviews on a quadrennial basis, and requests the Secretary-General to postpone to its sixty-seventh session the submission, through the Economic and Social Council, of the comprehensive analysis of the implementation of Assembly resolution 62/208 to be prepared in accordance with the guidance contained in paragraph 143 thereof.
+
+66th plenary meeting
+
+21 December 2009
