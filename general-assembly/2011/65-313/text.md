@@ -1,0 +1,27 @@
+# A/RES/65/313: Follow-up to the Conference on the World Financial and Economic Crisis and Its Impact on Development
+
+Resolution adopted by the General Assembly on 12 September 2011
+
+[without reference to a Main Committee (A/65/L.42/Rev.1)]
+
+65/313. Follow-up to the Conference on the World Financial and Economic Crisis and Its Impact on Development
+
+The General Assembly,
+
+Recalling its resolution 63/303 of 9 July 2009, in which it endorsed the Outcome of the Conference on the World Financial and Economic Crisis and Its Impact on Development, held in New York from 24 to 30 June 2009,
+
+Recalling also its resolution 63/305 of 31 July 2009, in which it decided to establish an ad hoc open-ended working group of the General Assembly to follow up on the issues contained in the Outcome of the Conference on the World Financial and Economic Crisis and Its Impact on Development,
+
+Recalling further its decision of 13 September 2010 to take note of the progress report of the Ad Hoc Open-ended Working Group of the General Assembly to follow up on the issues contained in the Outcome of the Conference on the World Financial and Economic Crisis and Its Impact on Development,
+
+Expressing deep concern about the ongoing adverse impact, particularly on development, of the world financial and economic crisis, recognizing that global growth is returning and that there is a need to sustain the recovery, which is fragile and uneven, and stressing the need to continue to address systemic fragilities and imbalances,
+
+Taking note of the important efforts undertaken nationally, regionally and internationally to respond to the challenges posed by the financial and economic crisis, in order to ensure a full return to growth with quality jobs, to reform and strengthen financial systems and to create strong, sustainable and balanced global growth,
+
+Recognizing the need to ensure proper follow-up to the outcomes of the Conference on the World Financial and Economic Crisis and Its Impact on Development,
+
+Decides to explore further, at its sixty-sixth session, the most efficient modalities for the intergovernmental follow-up process of the Conference on the World Financial and Economic Crisis and Its Impact on Development, and in this regard requests the President of the General Assembly to hold open, inclusive, timely and transparent consultations with all Member States.
+
+118th plenary meeting
+
+12 September 2011
