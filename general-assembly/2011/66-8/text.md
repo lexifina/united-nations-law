@@ -1,0 +1,31 @@
+# A/RES/66/8: Programme planning
+
+Resolution adopted by the General Assembly on 11 November 2011
+
+[on the report of the Fifth Committee (A/66/525)]
+
+66/8. Programme planning
+
+The General Assembly,
+
+Recalling its resolutions 37/234 of 21 December 1982, 38/227 A of 20 December 1983, 41/213 of 19 December 1986, 55/234 of 23 December 2000, 56/253 of 24 December 2001, 57/282 of 20 December 2002, 58/268 and 58/269 of 23 December 2003, 59/275 of 23 December 2004, 60/257 of 8 May 2006, 61/235 of 22 December 2006, 62/224 of 22 December 2007 and 65/244 of 24 December 2010,
+
+Recalling also the terms of reference of the Committee for Programme and Coordination, as outlined in the annex to Economic and Social Council resolution 2008 (LX) of 14 May 1976,
+
+Having considered the report of the Committee for Programme and Coordination on the work of its fifty-first session,
+
+1. Reaffirms the role of the Committee for Programme and Coordination as the main subsidiary organ of the General Assembly and the Economic and Social Council for planning, programming and coordination;
+
+2. Re-emphasizes the role of the plenary and the Main Committees of the General Assembly in reviewing and taking action on the appropriate recommendations of the Committee for Programme and Coordination relevant to their work, in accordance with regulation 4.10 of the Regulations and Rules Governing Programme Planning, the Programme Aspects of the Budget, the Monitoring of Implementation and the Methods of Evaluation;
+
+3. Stresses that setting the priorities of the United Nations is the prerogative of the Member States, as reflected in legislative mandates;
+
+4. Also stresses the need for Member States to participate fully in the budget preparation process, from its early stages and throughout the process;
+
+5. Recalls paragraph 131 of the report of the Committee for Programme and Coordination, and reaffirms the provisions of General Assembly resolutions 62/236 of 22 December 2007, 63/260 of 24 December 2008, 64/243 of 24 December 2009 and 65/244 of 24 December 2010 concerning the appointment of the Under-Secretary-General and Special Adviser on Africa, and in this regard reiterates its request to the Secretary-General to abide by those mandates;
+
+6. Endorses the conclusions and recommendations of the Committee for Programme and Coordination on evaluation, on the annual overview report of the United Nations System Chief Executives Board for Coordination for 2010/11 and on United Nations system support for the New Partnership for Africa's Development.
+
+58th plenary meeting
+
+11 November 2011
