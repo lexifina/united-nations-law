@@ -1,0 +1,35 @@
+# A/RES/66/221: International Year of Quinoa, 2013
+
+Resolution adopted by the General Assembly on 22 December 2011
+
+[on the report of the Second Committee (A/66/446)]
+
+66/221. International Year of Quinoa, 2013
+
+The General Assembly,
+
+Noting that quinoa is a natural food high in nutritional value,
+
+Recognizing that Andean indigenous peoples, through their traditional knowledge and practices of living well, in harmony with nature, have maintained, controlled, protected and preserved quinoa in its natural state, including its many varieties and landraces, as food for present and future generations,
+
+Affirming the need to focus world attention on the role that quinoa biodiversity can play, owing to the nutritional value of quinoa, in providing food security and nutrition and in the eradication of poverty in support of the achievement of the internationally agreed development goals, including the Millennium Development Goals, and of the outcome document of the High-level Plenary Meeting of the General Assembly on the Millennium Development Goals,
+
+Recalling resolution 15/2011 adopted on 2 July 2011 by the Conference of the Food and Agriculture Organization of the United Nations at its thirty-seventh session,
+
+Recalling also the Rome Declaration on World Food Security and the World Food Summit Plan of Action, the Declaration of the World Food Summit: five years later and the Declaration of the World Summit on Food Security,
+
+Recalling further Economic and Social Council resolution 1980/67 of 25 July 1980 on international years and anniversaries and General Assembly resolutions 53/199 of 15 December 1998 and 61/185 of 20 December 2006 on the proclamation of international years,
+
+Affirming the need to heighten public awareness of the nutritional, economic, environmental and cultural properties of quinoa,
+
+1. Decides to declare 2013 the International Year of Quinoa;
+
+2. Invites the Food and Agriculture Organization of the United Nations, mindful of the provisions of the annex to Economic and Social Council resolution 1980/67, to facilitate the implementation of the International Year of Quinoa, in collaboration with Governments and relevant organizations of the United Nations system, as well as indigenous peoples' organizations and non-governmental organizations, and also invites the Food and Agriculture Organization of the United Nations to keep the General Assembly informed of progress made in this regard;
+
+3. Stresses that any activities that may arise from the implementation of the present resolution should be met through extrabudgetary resources;
+
+4. Calls upon Governments and relevant regional and international organizations to make voluntary contributions and lend other forms of support to the Year, and invites non-governmental organizations, other relevant stakeholders and the private sector to make voluntary contributions to and support the Year.
+
+91st plenary meeting
+
+22 December 2011
