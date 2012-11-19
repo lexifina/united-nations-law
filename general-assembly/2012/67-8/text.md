@@ -1,0 +1,25 @@
+# A/RES/67/8: Cooperation between the United Nations and the Organization for the Prohibition of Chemical Weapons
+
+Resolution adopted by the General Assembly on 19 November 2012
+
+[without reference to a Main Committee (A/67/L.7 and Add.1)]
+
+67/8. Cooperation between the United Nations and the Organization for the Prohibition of Chemical Weapons
+
+The General Assembly,
+
+Recalling its resolution 65/236 of 22 December 2010 on cooperation between the United Nations and the Organization for the Prohibition of Chemical Weapons,
+
+Having received the annual report for 2010 and the draft report for 2011 of the Organization for the Prohibition of Chemical Weapons on the implementation of the Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on Their Destruction,
+
+1. Takes note of the annual report for 2010 and the draft report for 2011 of the Organization for the Prohibition of Chemical Weapons submitted on its behalf by its Director General;
+
+2. Welcomes the convening of the high-level meeting of the Organization for the Prohibition of Chemical Weapons at United Nations Headquarters on 1 October 2012 on the theme "Fifteen Years of the Chemical Weapons Convention: Celebrating Success -- Committing to the Future", to commemorate the fifteenth anniversary of the entry into force of the Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on Their Destruction;
+
+3. Notes that the Third Special Session of the Conference of the States Parties to Review the Operation of the Chemical Weapons Convention will be held in The Hague from 8 to 19 April 2013;
+
+4. Decides to include in the provisional agenda of its sixty-ninth session, under the item entitled "Cooperation between the United Nations and regional and other organizations", the sub-item entitled "Cooperation between the United Nations and the Organization for the Prohibition of Chemical Weapons".
+
+40th plenary meeting
+
+19 November 2012
