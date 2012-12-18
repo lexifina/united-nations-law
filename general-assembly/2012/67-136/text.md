@@ -1,0 +1,23 @@
+# A/RES/67/136: Inclusion of South Sudan in the list of least developed countries
+
+Resolution adopted by the General Assembly on 18 December 2012
+
+[without reference to a Main Committee (A/67/L.43 and Add.1)]
+
+67/136. Inclusion of South Sudan in the list of least
+
+developed countries
+
+The General Assembly,
+
+Noting that South Sudan became a member of the United Nations on 14 July 2011,
+
+Recalling Economic and Social Council resolution 2012/32 of 27 July 2012,
+
+Noting that South Sudan has given its consent to be included in the list of least developed countries,
+
+Endorses the recommendation of the Economic and Social Council that South Sudan be added to the list of least developed countries.
+
+59th plenary meeting
+
+18 December 2012
