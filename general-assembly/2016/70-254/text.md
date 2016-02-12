@@ -1,0 +1,23 @@
+# A/RES/70/254: Secretary-General’s Plan of Action to Prevent Violent Extremism
+
+Resolution adopted by the General Assembly on 12 February 2016
+
+[without reference to a Main Committee (A/70/L.41)]
+
+70/254. Secretary-General’s Plan of Action to Prevent Violent Extremism
+
+The General Assembly,
+
+Reaffirming its determination to further strengthen the role, capacity, effectiveness and efficiency of the United Nations system,
+
+Stressing that it is essential to address the threat posed by violent extremism as and when conducive to terrorism, and recognizing that violent extremism cannot and should not be associated with any religion, nationality, civilization or ethnic group,
+
+1. Welcomes the initiative by the Secretary-General, and takes note of his Plan of Action to Prevent Violent Extremism;[1]
+
+2. Decides to give further consideration to the Plan of Action to Prevent Violent Extremism, beginning in the United Nations Global Counter-Terrorism Strategy review in June 2016, as well as in other relevant forums.
+
+84th plenary meeting
+
+12 February 2016
+
+[1] See A/70/674; see also A/70/675.
