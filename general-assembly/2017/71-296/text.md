@@ -1,0 +1,27 @@
+# A/RES/71/296: Triennial review of the rates and standards for reimbursement to Member States for contingent-owned equipment
+
+Resolution adopted by the General Assembly on 30 June 2017
+
+[on the report of the Fifth Committee (A/71/708/Add.1 and Corr.1)]
+
+71/296. Triennial review of the rates and standards for reimbursement to Member States for contingent-owned equipment
+
+The General Assembly,
+
+Recalling its resolution 68/282 of 30 June 2014,
+
+Having considered the letter dated 8 February 2017 from the Chair of the 2017 Working Group on Contingent-Owned Equipment to the Chair of the Fifth Committee transmitting the report of the Working Group, [1] the report of the Secretary-General on the triennial review of the rates and standards for reimbursement to Member States for contingent-owned equipment[2] and the related report of the Advisory Committee on Administrative and Budgetary Questions, [3]
+
+1. Takes note of the report of the 2017 Working Group on Contingent-Owned Equipment[1] and the report of the Secretary-General;[2]
+
+2. Endorses the conclusions and recommendations contained in the report of the Advisory Committee on Administrative and Budgetary Questions. [3]
+
+89th plenary meeting
+
+30 June 2017
+
+[1] A/C.5/71/20.
+
+[2] A/71/802.
+
+[3] A/71/872.
