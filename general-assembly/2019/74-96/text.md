@@ -1,0 +1,37 @@
+# A/RES/74/96: Offers by Member States of study and training facilities for inhabitants of Non-Self-Governing Territories
+
+Resolution adopted by the General Assembly on 13 December 2019
+
+[on the report of the Special Political and Decolonization Committee (Fourth Committee) (A/74/417)]
+
+74/96. Offers by Member States of study and training facilities for inhabitants of Non-Self-Governing Territories
+
+The General Assembly,
+
+Recalling its resolution 73/106 of 7 December 2018,
+
+Having examined the report of the Secretary-General,[1] prepared pursuant to its resolution 845 (IX) of 22 November 1954,
+
+Conscious of the importance of promoting the educational advancement of the inhabitants of Non-Self-Governing Territories,
+
+Strongly convinced that the continuation and expansion of offers of scholarships is essential in order to meet the increasing need of students from Non-Self-Governing Territories for educational and training assistance, and considering that students in those Territories should be encouraged to avail themselves of such offers,
+
+1. Takes note of the report of the Secretary-General;[1]
+
+2. Expresses its appreciation to those Member States that have made scholarships available to the inhabitants of Non-Self-Governing Territories;
+
+3. Invites all States to make or continue to make generous offers of study and training facilities to the inhabitants of those Territories that have not yet attained self-government or independence and, wherever possible, to provide travel funds to prospective students;
+
+4. Urges the administering Powers to take effective measures to ensure the widespread and continuous dissemination in the Territories under their administration
+
+Offers by Member States of study and training facilities A/RES/74/96 for inhabitants of Non-Self-Governing Territories of information relating to offers of study and training facilities made by States and to provide all the facilities necessary to enable students to avail themselves of such offers;
+
+5. Requests the Secretary-General to report to the General Assembly at its seventy-fifth session on the implementation of the present resolution;
+
+6. Draws the attention of the Special Committee on the Situation with regard to the Implementation of the Declaration on the Granting of Independence to Colonial Countries and Peoples to the present resolution.
+
+47th plenary meeting
+
+13 December 2019
+
+[1] A/74/65 and A/74/65/Add.1.
