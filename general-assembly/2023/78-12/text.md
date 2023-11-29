@@ -1,0 +1,17 @@
+# A/RES/78/12: World Duchenne Awareness Day
+
+RESOLUTION 78/12 Adopted at the 41st plenary meeting, on 29 November 2023, without a vote, on the basis of draft resolution A/78/L.12, sponsored by: Albania, Algeria, Andorra, Antigua and Barbuda, Argentina, Armenia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Bolivia (Plurinational State of), Brazil, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Canada, Central African Republic, Chad, Chile, China, Colombia, Comoros, Congo, Costa Rica, Côte d’Ivoire, Croatia, Cuba, Cyprus, Denmark, Djibouti, Dominica, Dominican Republic, Egypt, El Salvador, Estonia, Georgia, Ghana, Greece, Guatemala, Guinea, Guyana, Honduras, Hungary, India, Indonesia, Iraq, Ireland, Japan, Jordan, Kazakhstan, Kiribati, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Libya, Liechtenstein, Luxembourg, Malawi, Malaysia, Maldives, Marshall Islands, Mauritania, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nepal, Netherlands (Kingdom of the), Nicaragua, Niger, Nigeria, North Macedonia, Norway, Oman, Pakistan, Palau, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Republic of Moldova, Romania, Saint Vincent and the Grenadines, San Marino, Saudi Arabia, Senegal, Sierra Leone, Singapore, Slovenia, Somalia, South Africa, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Sweden, Tajikistan, Thailand, Togo, Tonga, Trinidad and Tobago, Tunisia, Türkiye, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Republic of Tanzania, Uzbekistan, Vanuatu, Venezuela (Bolivarian Republic of), Viet Nam, Yemen, Zambia 78/12. World Duchenne Awareness Day The General Assembly,
+
+Recalling the Universal Declaration of Human Rights,37 the International Covenant on Economic, Social and Cultural Rights,38 the Convention on the Rights of the Child39 and the Convention on the Rights of Persons with Disabilities,40
+
+Reaffirming its resolution 70/1 of 25 September 2015, entitled “Transforming our world: the 2030 Agenda for Sustainable Development”, in which it adopted a wide, far-reaching and people-centred set of universal and transformative Sustainable Development Goals and targets, and its commitment to working tirelessly for the full implementation of the Agenda by 2030, with the endeavour to reach the furthest behind first, including people living with rare diseases,
+
+Recalling its resolution 76/132 of 16 December 2021,
+
+Encouraging Member States and relevant United Nations agencies, in collaboration with relevant stakeholders and organizations, to actively raise awareness on the specific challenges and needs faced by individuals and families in the rare diseases community through national campaigns, educational programmes and information dissemination, with the goal of fostering greater understanding and empathy towards those affected by rare diseases and promoting global solidarity,
+
+Recognizing that Duchenne muscular dystrophy is one of the most common paediatric genetic rare diseases,
+
+1. Decides to designate 7 September, the current World Duchenne Awareness Day, as a United Nations Day, to be observed every year beginning in 2024;
+
+2. Invites all Member States, organizations of the United Nations system and other international and regional organizations, as well as civil society, including non‑governmental organizations and individuals, to observe World Duchenne Awareness Day in an appropriate manner.
