@@ -1,0 +1,29 @@
+# A/RES/78/13: Implementation of the Declaration of the Indian Ocean as a Zone of Peace
+
+RESOLUTION 78/13 Adopted at the 42nd plenary meeting, on 4 December 2023, by a recorded vote of 138 to 4, with 42 abstentions,* on the recommendation of the Committee (A/78/401, para. 7)1 * In favour: Afghanistan, Algeria, Angola, Antigua and Barbuda, Argentina, Armenia, Australia, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bhutan, Bolivia (Plurinational State of), Botswana, Brazil, Brunei Darussalam, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, Chile, China, Colombia, Comoros, Congo, Costa Rica, Côte d’Ivoire, Cuba, Democratic People’s Republic of Korea, Democratic Republic of the Congo, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Ethiopia, Gambia, Ghana, Grenada, Guatemala, Guinea, Guinea-Bissau, Guyana, Haiti, Honduras, India, Indonesia, Iran (Islamic Republic of), Iraq, Jamaica, Japan, Jordan, Kazakhstan, Kenya, Kiribati, Kuwait, Kyrgyzstan, Lao People’s Democratic Republic, Lebanon, Lesotho, Libya, Madagascar, Malawi, Malaysia, Maldives, Mali, Mauritania, Mauritius, Mexico, Mongolia, Morocco, Mozambique, Myanmar, Namibia, Nepal, Netherlands (Kingdom of the), New Zealand, Nicaragua, Niger, Nigeria, North Macedonia, Norway, Oman, Pakistan, Palau, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Qatar, Republic of Korea, Russian Federation, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Saudi Arabia, Senegal, Seychelles, Sierra Leone, Singapore, Solomon Islands, Somalia, South Africa, Sri Lanka, Sudan, Suriname, Syrian Arab Republic, Tajikistan, Thailand, Timor-Leste, Togo, Tonga, Trinidad and Tobago, Tunisia, Turkmenistan, Uganda, United Arab Emirates, United Republic of Tanzania, Uruguay, Uzbekistan, Vanuatu, Viet Nam, Yemen, Zambia, Zimbabwe Against: France, Israel, United Kingdom of Great Britain and Northern Ireland, United States of America Abstaining: Albania, Andorra, Austria, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, Georgia, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Marshall Islands, Micronesia (Federated States of), Monaco, Montenegro, Poland, Portugal, Republic of Moldova, Romania, San Marino, Serbia, Slovakia, Slovenia, South Sudan, Spain, Sweden, Switzerland, Türkiye, Ukraine 78/13. Implementation of the Declaration of the Indian Ocean as a Zone of Peace The General Assembly,
+
+Recalling the Declaration of the Indian Ocean as a Zone of Peace, contained in its resolution 2832 (XXVI) of 16 December 1971, and recalling also its resolutions 54/47 of 1 December 1999, 56/16 of 29 November 2001, 58/29 of 8 December 2003, 60/48 of 8 December 2005, 62/14 of 5 December 2007, 64/23 of 2 December 2009, 66/22 of 2 December 2011, 68/24 of 5 December 2013, 70/22 of 7 December 2015, 72/21 of 4 December 2017, 74/25 of 12 December 2019 and 76/17 of 6 December 2021 and other relevant resolutions,
+
+Recalling also the report of the Meeting of the Littoral and Hinterland States of the Indian Ocean, held in New York from 2 to 13 July 1979,2
+
+Recalling further paragraph 102 of the Final Document of the Thirteenth Conference of Heads of State or Government of Non-Aligned Countries, held in Kuala Lumpur on 24 and 25 February 2003,3 in which it was noted, inter alia, that the Chair of the Ad Hoc Committee on the Indian Ocean would continue his informal consultations on the future work of the Committee,
+
+Emphasizing the need to foster consensual approaches that are conducive to the pursuit of such endeavours, Noting the initiatives taken by countries of the region to promote cooperation, in particular economic cooperation, in the Indian Ocean area and the possible contribution of such initiatives to overall objectives of a zone of peace,
+
+Convinced that the participation of all permanent members of the Security Council and the major maritime users of the Indian Ocean in the work of the Ad Hoc Committee is important and would assist the progress of a mutually beneficial dialogue to develop conditions of peace, security and stability in the Indian Ocean region,
+
+Considering that greater efforts and more time are required to develop a focused discussion on practical measures to ensure conditions of peace, security and stability in the Indian Ocean region,
+
+The draft resolution recommended in the report was sponsored in the Committee by Indonesia (on behalf of the States Members of the United Nations that are members of the Movement of Non-Aligned Countries).
+
+Official Records of the General Assembly, Thirty-fourth Session, Supplement No. 45 and corrigendum (A/34/45 and A/34/45/Corr.1). A/57/759-S/2003/332, annex I II. Resolutions adopted on the reports of the First Committee Having considered the report of the Ad Hoc Committee,4
+
+1. Takes note of the report of the Ad Hoc Committee on the Indian Ocean;
+
+2. Reiterates its conviction that the participation of all permanent members of the Security Council and the major maritime users of the Indian Ocean in the work of the Ad Hoc Committee is important and would greatly facilitate the development of a mutually beneficial dialogue to advance peace, security and stability in the Indian Ocean region;
+
+3. Requests the Chair of the Ad Hoc Committee to continue his informal consultations with the members of the Committee and to report through the Committee to the General Assembly at its eightieth session;
+
+4. Requests the Secretary-General to continue to render, within existing resources, all necessary assistance to the Ad Hoc Committee, including the provision of summary records;
+
+5. Decides to include in the provisional agenda of its eightieth session the item entitled “Implementation of the Declaration of the Indian Ocean as a Zone of Peace”.
