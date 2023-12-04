@@ -1,0 +1,51 @@
+# A/RES/78/22: Role of science and technology in the context of international security and disarmament
+
+RESOLUTION 78/22 Adopted at the 42nd plenary meeting, on 4 December 2023, without a vote, on the recommendation of the Committee (A/78/408, para. 7)51 78/22. Role of science and technology in the context of international security and disarmament The General Assembly,
+
+Recognizing that scientific and technological developments can have both civilian and military applications and that progress in science and technology for civilian applications needs to be maintained and encouraged, Underlining the keen interest of the international community to keep abreast of the latest developments in science and technology of relevance to international security and disarmament and to channel scientific and technological developments for beneficial purposes,
+
+Mindful of the need to regulate the transfer of technologies for peaceful uses, in accordance with relevant international obligations, to address the risk of proliferation by States or non‑State actors,
+
+Acknowledging the need to continue the exchange of technologies for peaceful uses, including in accordance with relevant international obligations,
+
+Mindful of the rights of States, reflected in relevant international agreements, regarding the development, production, transfer and use of technologies for peaceful purposes, in accordance with relevant international obligations, as well as the need for all Member States to fulfil their obligations in relation to arms control and disarmament and to prevent proliferation in all its aspects of all weapons of mass destruction and their means of delivery,
+
+Cognizant of the discussions on developments in science and technology at the International Atomic Energy Agency and the Organisation for the Prohibition of Chemical Weapons and the decision of the Ninth Review Conference of the States Parties to the Convention on the Prohibition of the Development, Production and Stockpiling of Bacteriological (Biological) and Toxin Weapons and on Their Destruction to develop with a view to establishing a See resolution S-10/2.
+
+The draft resolution recommended in the report was sponsored in the Committee by: Afghanistan, Australia, Austria, Bangladesh, Bhutan, Bolivia (Plurinational State of), Brazil, Congo, Croatia, Djibouti, Eritrea, Ethiopia, Finland, Germany, Guinea, Hungary, Iceland, India, Israel, Italy, Japan, Kenya, Kiribati, Kyrgyzstan, Maldives, Malta, Mauritius, Montenegro, Netherlands (Kingdom of the), Nicaragua, North Macedonia, Norway, Paraguay, Portugal, Republic of Korea, Republic of Moldova, Singapore, Slovenia, Spain, Sri Lanka, Sweden, Switzerland and Venezuela (Bolivarian Republic of).
+
+II. Resolutions adopted on the reports of the First Committee mechanism to review and assess scientific and technological developments relevant to the Convention52 and to provide States parties with relevant advice,53
+
+Cognizant also of the discussions in the Conference on Disarmament in 2023,
+
+Mindful of the discussions in other forums, such as the Committee on the Peaceful Uses of Outer Space, on the long-term sustainability of outer space activities and on the prevention of an arms race in outer space in the United Nations disarmament machinery,
+
+Noting the discussions on various dimensions of emerging technologies under the framework of the Convention on Prohibitions or Restrictions on the Use of Certain Conventional Weapons Which May Be Deemed to Be Excessively Injurious or to Have Indiscriminate Effects,54 and recalling the discussions and progress made by the Group of Governmental Experts on lethal autonomous weapons systems during its sessions held from 2018 to 2023, Noting also the discussions within the United Nations and the specialized agencies on developments in the field of information and communications technologies, including in the context of international security,
+
+Acknowledging that the accelerating pace of technological change necessitates a system-wide assessment of the potential impact of developments in science and technology on international security and disarmament, with due regard to avoiding duplication and complementing efforts already under way in United Nations entities and in the framework of the relevant international conventions,
+
+Noting the discussions on current developments in science and technology and their potential impact on international security and disarmament efforts in the Advisory Board on Disarmament Matters,
+
+1. Invites Member States to continue efforts to apply developments in science and technology for disarmament-related purposes, including the verification of disarmament, arms control and non‑proliferation instruments, and to make disarmament-related technologies available to interested States;
+
+2. Calls upon Member States to remain vigilant in understanding new and emerging developments in science and technology that could imperil international security, and underlines the importance of Member States engaging with experts from industry, the research community and civil society in addressing this challenge;
+
+3. Takes note of the updated report of the Secretary-General on current developments in science and technology and their potential impact on international security and disarmament efforts;55
+
+4. Requests the Secretary-General to submit to the General Assembly at its seventy-ninth session an updated report on the matter;
+
+5. Encourages the Advisory Board on Disarmament Matters to continue its discussions on current developments in science and technology and their potential impact on international security and disarmament efforts;
+
+6. Encourages Member States to organize events such as conferences, seminars, workshops and exhibitions, at the national, regional and international levels, on the role of science and technology in the context of international security and disarmament, in order to facilitate multilateral dialogue, as well as dialogue among relevant stakeholders, on current developments in science and technology and their potential impact on international security and disarmament efforts;
+
+7. Decides to include in the provisional agenda of its seventy-ninth session the item entitled “Role of science and technology in the context of international security and disarmament”.
+
+United Nations, Treaty Series, vol. 1015, No. 14860.
+
+BWC/CONF.IX/9, sect. II.E.
+
+United Nations, Treaty Series, vol. 1342, No. 22495.
+
+A/78/268.
+
+II. Resolutions adopted on the reports of the First Committee
