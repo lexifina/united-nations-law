@@ -1,0 +1,19 @@
+# A/RES/78/183 B: Enlargement of the Executive Committee of the Programme of the United Nations High Commissioner for Refugees
+
+RESOLUTION 78/183 B Adopted at the 50th plenary meeting, on 19 December 2023, by a recorded vote of 128 to 4, with 43 abstentions,* on the recommendation of the Committee (A/78/474, para. 26)208 * In favour: Albania, Andorra, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahamas, Bangladesh, Barbados, Belgium, Belize, Bhutan, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Cabo Verde, Cambodia, Canada, Chile, Colombia, Costa Rica, Côte d’Ivoire, Croatia, Cuba, Cyprus, Czechia, Democratic Republic of the Congo, Denmark, Dominican Republic, Ecuador, El Salvador, Estonia, Eswatini, Ethiopia, Finland, France, Gabon, Gambia, Georgia, Germany, Ghana, Greece, Grenada, Guatemala, Guinea, Guyana, Haiti, Honduras, Hungary, Iceland, Ireland, Israel, Italy, Jamaica, Japan, Kazakhstan, Kenya, Kiribati, Kyrgyzstan, Latvia, Liechtenstein, Lithuania, Luxembourg, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Mexico, Micronesia (Federated States of), Monaco, Montenegro, Morocco, Mozambique, Myanmar, Nepal, Netherlands (Kingdom of the), New Zealand, Nigeria, North Macedonia, Norway, Palau, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal, Republic of Korea, Republic of Moldova, Romania, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Serbia, Seychelles, Sierra Leone, Singapore, Slovakia, Slovenia, South Sudan, Spain, Suriname, Sweden, Switzerland, Tajikistan, Thailand, Timor-Leste, Trinidad and Tobago, Türkiye, Tuvalu, Uganda, Ukraine, United Kingdom of Great Britain and Northern Ireland, United Republic of Tanzania, United States of America, Uruguay, Uzbekistan, Vanuatu, Zambia, Zimbabwe Against: Democratic People’s Republic of Korea, Nicaragua, Russian Federation, Syrian Arab Republic Abstaining: Algeria, Bahrain, Belarus, Cameroon, Central African Republic, China, Comoros, Congo, Djibouti, Dominica, Egypt, Equatorial Guinea, Eritrea, Guinea-Bissau, India, Indonesia, Iran (Islamic Republic of), Iraq, Jordan, Kuwait, Lao People’s Democratic Republic, Lebanon, Lesotho, Libya, Madagascar, Mauritania, Mongolia, Namibia, Niger, Oman, Pakistan, Qatar, Saudi Arabia, Senegal, Somalia, South Africa, Sri Lanka, Sudan, Togo, Tunisia, United Arab Emirates, Viet Nam, Yemen 78/183. Enlargement of the Executive Committee of the Programme of the United Nations High Commissioner for Refugees B The General Assembly,
+
+Taking note of Economic and Social Council decision 2023/354 of 26 July 2023 concerning the enlargement of the Executive Committee of the Programme of the United Nations High Commissioner for Refugees,
+
+Taking note also of the request regarding the enlargement of the Executive Committee contained in the note verbale dated 26 April 2023 from the Permanent Mission of Ukraine to the United Nations addressed to the Secretary-General,209
+
+1. Decides to increase the number of members of the Executive Committee of the Programme of the United Nations High Commissioner for Refugees from 109 States to 110 States;
+
+2. Requests the Economic and Social Council to elect the additional member at a meeting of its management segment in 2024.
+
+E/2023/52.
+
+The draft resolution recommended in the report was sponsored in the Committee by: Albania, Argentina, Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Georgia, Germany, Greece, Guatemala, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Montenegro, Netherlands (Kingdom of the), Poland, Portugal, Republic of Moldova, Romania, Slovakia, Slovenia, Spain, Sweden, Türkiye, Ukraine and United States of America.
+
+E/2023/96.
+
+V. Resolutions adopted on the reports of the Third Committee
