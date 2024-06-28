@@ -1,0 +1,53 @@
+# A/RES/78/295: Financing of the United Nations Logistics Base at Brindisi, Italy
+
+Resolution adopted by the General Assembly on 28 June 2024
+
+[on the report of the Fifth Committee (A/78/920, para. 13)]
+
+78/295. Financing of the United Nations Logistics Base at Brindisi, Italy
+
+The General Assembly,
+
+Recalling section XIV of its resolution 49/233 A of 23 December 1994 and its resolution 62/231 of 22 December 2007,
+
+Recalling also its decision 50/500 of 17 September 1996 on the financing of the United Nations Logistics Base at Brindisi, Italy, and its subsequent resolutions thereon, the latest of which was resolution 77/305 of 30 June 2023,
+
+Recalling further its resolution 56/292 of 27 June 2002 concerning the establishment of the strategic deployment stocks and its subsequent resolutions on the status of the implementation of the strategic deployment stocks, the latest of which was resolution 77/305,
+
+Having considered the reports of the Secretary-General on the financing of the United Nations Logistics Base[1] and the related report of the Advisory Committee on Administrative and Budgetary Questions,[2]
+
+Reiterating the importance of establishing an accurate inventory of assets,
+
+1. Notes with appreciation the facilities provided by the Government of Italy to the United Nations Logistics Base at Brindisi, Italy, and by the Government of Spain to the secondary active telecommunications facility in Valencia, Spain;
+
+2. Endorses the conclusions and recommendations contained in the report of the Advisory Committee on Administrative and Budgetary Questions, and requests the Secretary-General to ensure their full implementation;
+
+3. Requests the Secretary-General to ensure the full implementation of the relevant provisions of its resolutions 59/296 of 22 June 2005, 60/266 of 30 June 2006, 61/276 of 29 June 2007, 64/269 of 24 June 2010, 65/289 of 30 June 2011, 66/264 of 21 June 2012, 69/307 of 25 June 2015, 70/286 of 17 June 2016 and 76/274 of 29 June 2022, as well as other relevant resolutions;
+
+Budget performance report for the period from 1 July 2022 to 30 June 2023
+
+4. Takes note of the report of the Secretary-General on the budget performance of the United Nations Logistics Base for the period from 1 July 2022 to 30 June 2023;[3]
+
+Budget estimates for the period from 1 July 2024 to 30 June 2025
+
+5. Approves the cost estimates for the United Nations Logistics Base amounting to 67,935,300 United States dollars for the period from 1 July 2024 to 30 June 2025;
+
+Financing of the budget estimates for the period from 1 July 2024 to 30 June 2025
+
+6. Decides that the requirements for the United Nations Logistics Base for the period from 1 July 2024 to 30 June 2025 shall be financed as follows:
+
+(a) The unencumbered balance and other revenue in the amount of 3,346,100 dollars in respect of the financial period ended 30 June 2023, to be applied against the resources required for the period from 1 July 2024 to 30 June 2025;
+
+(b) The balance of 64,589,200 dollars, to be prorated among the budgets of the active peacekeeping operations for the period from 1 July 2024 to 30 June 2025;
+
+(c) The estimated staff assessment income of 5,890,000 dollars, comprising the amount of 6,569,300 dollars for the period from 1 July 2024 to 30 June 2025 and the decrease of 679,300 dollars in respect of the period from 1 July 2022 to 30 June 2023, to be offset against the balance referred to in subparagraph (b) above, to be prorated among the budgets of the individual active peacekeeping operations;
+
+7. Also decides to consider at its seventy-ninth session the question of the financing of the United Nations Logistics Base.
+
+95th plenary meeting 28 June 2024
+
+1 A/78/613 and A/78/735 .
+
+2 A/78/744/Add.5 .
+
+3 A/78/613 .
