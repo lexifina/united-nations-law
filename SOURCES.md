@@ -6,6 +6,9 @@
 | Charter amendments | United Nations Treaty Collection, chapter I, 5 (a) to (c) | 3 |
 | General Assembly resolutions | text of the UN's own XML copy of the resolution (DGACM, unofficial copy) | 1,337 |
 | General Assembly resolutions | text layer of the PDF the United Nations published | 2,278 |
+| General Assembly resolutions | text recognition (Tesseract 5.4) of the official volume of resolutions | 6,953 |
+| General Assembly resolutions | text layer of the United Nations' scan of the official volume of resolutions, checked against a second text recognition (Tesseract 5.4) | 127 |
+| General Assembly resolutions | text recognition (Surya) of the official volume of resolutions | 2 |
 | General Assembly resolutions | text of the English original as published by the United Nations (Parallel Corpus v1.0, DGACM) https://www.un.org/dgacm/en/content/uncorpus/download | 5,482 |
 | General Assembly resolutions | text layer of the official annual volume of resolutions | 619 |
 | Security Council resolutions | text of the UN's own XML copy of the resolution (DGACM, unofficial copy) | 1,548 |
